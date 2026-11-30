@@ -26,3 +26,8 @@ dist-ssr
 raw_docs/
 scripts/
 .venv/
+
+# Tài liệu gốc & script xử lý dữ liệu
+raw_docs/
+scripts/
+.venv/
