@@ -1,0 +1,1766 @@
+[
+  {
+    "id": "c1-01",
+    "chapter": 1,
+    "type": "concept",
+    "question": "Khái niệm tư tưởng Hồ Chí Minh lần đầu tiên được Đảng nêu ở Đại hội nào?",
+    "correct_answer": "Đại hội Đảng toàn quốc lần thứ VII.",
+    "distractors": [
+      "Đại hội Đảng toàn quốc lần thứ VI.",
+      "Đại hội Đảng toàn quốc lần thứ IX.",
+      "Đại hội Đảng toàn quốc lần thứ XI."
+    ],
+    "explanation": "Theo ghi chú bài giảng, Đại hội VII là lần đầu Đảng nêu cao tư tưởng Hồ Chí Minh. Đề tham khảo (câu 40) cũng chọn Đại hội VII.",
+    "tip": null
+  },
+  {
+    "id": "c1-02",
+    "chapter": 1,
+    "type": "concept",
+    "question": "Đại hội nào của Đảng đã bổ sung, làm rõ khái niệm tư tưởng Hồ Chí Minh?",
+    "correct_answer": "Đại hội Đảng toàn quốc lần thứ IX và lần thứ XI.",
+    "distractors": [
+      "Đại hội Đảng toàn quốc lần thứ VII và lần thứ IX.",
+      "Đại hội Đảng toàn quốc lần thứ VIII và lần thứ XI.",
+      "Đại hội Đảng toàn quốc lần thứ IX và lần thứ X."
+    ],
+    "explanation": "Đại hội IX (2001) làm rõ bản chất, nội dung, nguồn gốc, giá trị, ý nghĩa của tư tưởng Hồ Chí Minh; Đại hội XI đưa ra định nghĩa đầy đủ.",
+    "tip": null
+  },
+  {
+    "id": "c1-03",
+    "chapter": 1,
+    "type": "concept",
+    "question": "Đại hội nào của Đảng lần đầu tiên khẳng định “lấy chủ nghĩa Mác – Lênin làm kim chỉ nam cho mọi hành động”?",
+    "correct_answer": "Đại hội Đảng toàn quốc lần thứ VII.",
+    "distractors": [
+      "Đại hội Đảng toàn quốc lần thứ VI.",
+      "Đại hội Đảng toàn quốc lần thứ VIII.",
+      "Đại hội Đảng toàn quốc lần thứ IX."
+    ],
+    "explanation": "Đại hội VII lần đầu khẳng định lấy chủ nghĩa Mác – Lênin làm kim chỉ nam hành động, nền tảng tư tưởng (cùng với tư tưởng Hồ Chí Minh).",
+    "tip": null
+  },
+  {
+    "id": "c1-04",
+    "chapter": 1,
+    "type": "timeline",
+    "question": "Tác phẩm Đường Kách mệnh được xuất bản vào năm nào?",
+    "correct_answer": "Năm 1927.",
+    "distractors": [
+      "Năm 1925.",
+      "Năm 1926.",
+      "Năm 1930."
+    ],
+    "explanation": "Đường Kách mệnh (1927) tập hợp các bài giảng ở lớp huấn luyện cán bộ; ra đời đánh dấu giai đoạn “vạch đường đi” cho cách mạng Việt Nam.",
+    "tip": "Bản án chế độ thực dân Pháp 1925 → Đường Kách mệnh 1927 (cách nhau 2 năm)."
+  },
+  {
+    "id": "c1-05",
+    "chapter": 1,
+    "type": "concept",
+    "question": "Hội liên hiệp các dân tộc bị áp bức ở Á Đông đã xuất bản tác phẩm nào của Nguyễn Ái Quốc?",
+    "correct_answer": "Tác phẩm Đường Kách mệnh (1927).",
+    "distractors": [
+      "Tác phẩm Bản án chế độ thực dân Pháp.",
+      "Tác phẩm Sửa đổi lối làm việc (1947).",
+      "Tác phẩm Nhật ký trong tù (1943)."
+    ],
+    "explanation": "Đường Kách mệnh do Hội liên hiệp các dân tộc bị áp bức ở Á Đông xuất bản năm 1927; Bản án chế độ thực dân Pháp là tác phẩm tiếng Pháp xuất bản năm 1925.",
+    "tip": null
+  },
+  {
+    "id": "c1-06",
+    "chapter": 1,
+    "type": "quote",
+    "question": "Câu “Kách mệnh muốn thành công trước hết phải có đảng” nằm trong tác phẩm nào?",
+    "correct_answer": "Tác phẩm Đường Kách mệnh.",
+    "distractors": [
+      "Tác phẩm Sửa đổi lối làm việc.",
+      "Tác phẩm Nhật ký trong tù.",
+      "Tác phẩm Tuyên ngôn độc lập."
+    ],
+    "explanation": "Tư tưởng “làm cách mạng trước hết phải có Đảng cách mệnh” được nêu trong Đường Kách mệnh (1927).",
+    "tip": null
+  },
+  {
+    "id": "c1-07",
+    "chapter": 1,
+    "type": "number",
+    "question": "Trong cuộc đời hoạt động cách mạng, Hồ Chí Minh bị bắt mấy lần?",
+    "correct_answer": "2 lần: lần 1 (1931–1933), lần 2 (1942–1943).",
+    "distractors": [
+      "2 lần: lần 1 (1930–1932), lần 2 (1942–1943).",
+      "2 lần: lần 1 (1931–1933), lần 2 (1941–1943).",
+      "3 lần: (1931–1933), (1942–1943), (1945)."
+    ],
+    "explanation": "Theo tài liệu ôn tập, Người bị bắt 2 lần (31–33 và 42–43); đề tham khảo (câu 28) cũng chọn “2 lần”.",
+    "tip": "2 lần = 31–33 và 42–43."
+  },
+  {
+    "id": "c1-08",
+    "chapter": 1,
+    "type": "timeline",
+    "question": "Nguyễn Ái Quốc lấy tên Hồ Chí Minh vào năm nào?",
+    "correct_answer": "Năm 1942.",
+    "distractors": [
+      "Năm 1941.",
+      "Năm 1943.",
+      "Năm 1945."
+    ],
+    "explanation": "Năm 1942, khi bị chính quyền Tưởng Giới Thạch bắt (đề tham khảo câu 14), Người lấy tên Hồ Chí Minh; Nguyễn Ái Quốc là tên dùng từ năm 1919.",
+    "tip": "1919 Nguyễn Ái Quốc → 1942 Hồ Chí Minh."
+  },
+  {
+    "id": "c1-09",
+    "chapter": 1,
+    "type": "timeline",
+    "question": "Hồ Chí Minh đọc Tuyên ngôn độc lập vào ngày, tháng, năm nào?",
+    "correct_answer": "Ngày 2 tháng 9 năm 1945.",
+    "distractors": [
+      "Ngày 2 tháng 9 năm 1946.",
+      "Ngày 28 tháng 8 năm 1945.",
+      "Ngày 19 tháng 12 năm 1946."
+    ],
+    "explanation": "Ngày 2/9/1945 tại Quảng trường Ba Đình, Người đọc Tuyên ngôn độc lập khai sinh nước Việt Nam Dân chủ Cộng hòa; 28/8/1945 là ngày bắt đầu viết.",
+    "tip": "Đọc: 2/9/1945 – Viết: 28/8/1945."
+  },
+  {
+    "id": "c1-10",
+    "chapter": 1,
+    "type": "timeline",
+    "question": "Hồ Chí Minh bắt đầu viết Tuyên ngôn độc lập vào ngày, tháng, năm nào?",
+    "correct_answer": "Ngày 28 tháng 8 năm 1945.",
+    "distractors": [
+      "Ngày 2 tháng 9 năm 1945.",
+      "Ngày 28 tháng 9 năm 1945.",
+      "Ngày 19 tháng 8 năm 1945."
+    ],
+    "explanation": "Người bắt đầu viết Tuyên ngôn độc lập ngày 28/8/1945 và đọc ngày 2/9/1945.",
+    "tip": "Viết trước đọc ~5 ngày: 28/8 → 2/9."
+  },
+  {
+    "id": "c1-11",
+    "chapter": 1,
+    "type": "quote",
+    "question": "Câu “Nước Việt Nam có quyền được hưởng tự do và độc lập…” thuộc tác phẩm nào?",
+    "correct_answer": "Tuyên ngôn độc lập (2/9/1945).",
+    "distractors": [
+      "Lời kêu gọi toàn quốc kháng chiến.",
+      "Đường Kách mệnh (năm 1927).",
+      "Sửa đổi lối làm việc (1947)."
+    ],
+    "explanation": "Đây là câu nổi tiếng trong Tuyên ngôn độc lập (2/9/1945); đề tham khảo (câu 29) hỏi đúng câu này.",
+    "tip": null
+  },
+  {
+    "id": "c1-12",
+    "chapter": 1,
+    "type": "concept",
+    "question": "Vì sao tư tưởng Hồ Chí Minh được thể hiện trong chủ trương, đường lối của Đảng?",
+    "correct_answer": "Hồ Chí Minh sáng lập Đảng Cộng sản Việt Nam, chủ trì nhiều hội nghị và đại hội quan trọng.",
+    "distractors": [
+      "Hồ Chí Minh sáng lập Đảng Cộng sản Việt Nam, soạn thảo hai bản Hiến pháp đầu tiên của nước ta.",
+      "Hồ Chí Minh sáng lập Quốc tế Cộng sản, chủ trì nhiều hội nghị và đại hội quan trọng.",
+      "Hồ Chí Minh sáng lập Mặt trận Việt Minh, trực tiếp soạn thảo bản Tuyên ngôn độc lập."
+    ],
+    "explanation": "Người sáng lập Đảng và trực tiếp chủ trì nhiều hội nghị, đại hội quan trọng nên tư tưởng của Người thấm vào đường lối của Đảng. Soạn Hiến pháp thuộc phần chính sách, pháp luật Nhà nước.",
+    "tip": null
+  },
+  {
+    "id": "c1-13",
+    "chapter": 1,
+    "type": "concept",
+    "question": "Vì sao tư tưởng Hồ Chí Minh được thể hiện trong chính sách, pháp luật của Nhà nước?",
+    "correct_answer": "Soạn thảo Tuyên ngôn độc lập, làm Chủ tịch nước 1945–1969, soạn thảo hai Hiến pháp đầu tiên (1946 và 1959).",
+    "distractors": [
+      "Soạn thảo Tuyên ngôn độc lập, làm Chủ tịch nước 1945–1969, soạn thảo hai Hiến pháp đầu tiên (1946 và 1960).",
+      "Soạn thảo Tuyên ngôn độc lập, làm Chủ tịch nước 1946–1969, soạn thảo hai Hiến pháp đầu tiên (1946 và 1959).",
+      "Soạn thảo Cương lĩnh chính trị đầu tiên, làm Chủ tịch nước 1945–1969, soạn thảo hai Hiến pháp đầu tiên (1946 và 1959)."
+    ],
+    "explanation": "Theo tài liệu ôn tập: Người soạn Tuyên ngôn độc lập, giữ chức Chủ tịch nước 1945–1969 và soạn thảo hai Hiến pháp đầu tiên năm 1946 và 1959.",
+    "tip": "Hiến pháp: 1946 và 1959."
+  },
+  {
+    "id": "c1-14",
+    "chapter": 1,
+    "type": "concept",
+    "question": "Từ năm 1911 đến năm 1941, Hồ Chí Minh dùng bút danh nào (theo tài liệu ôn tập)?",
+    "correct_answer": "Trần Dân Tiên.",
+    "distractors": [
+      "Lý Thụy.",
+      "Tống Văn Sơ.",
+      "Ông Ké."
+    ],
+    "explanation": "Theo tài liệu ôn tập, đáp án là Trần Dân Tiên. Lý Thụy, Tống Văn Sơ là tên dùng ở Trung Quốc; Ông Ké là bí danh ở Cao Bằng.",
+    "tip": null
+  },
+  {
+    "id": "c2-01",
+    "chapter": 2,
+    "type": "number",
+    "question": "Có bao nhiêu cơ sở hình thành tư tưởng Hồ Chí Minh?",
+    "correct_answer": "3 cơ sở: thực tiễn, lý luận và nhân tố chủ quan (bản thân Bác).",
+    "distractors": [
+      "4 cơ sở: thực tiễn, lý luận, nhân tố chủ quan và nhân tố khách quan.",
+      "2 cơ sở: thực tiễn và lý luận, không tính nhân tố chủ quan (bản thân Bác).",
+      "5 cơ sở: thực tiễn, lý luận, chủ quan, truyền thống dân tộc và thời đại."
+    ],
+    "explanation": "Cơ sở khách quan gồm cơ sở thực tiễn và cơ sở lý luận; cùng với nhân tố chủ quan (phẩm chất cá nhân của Bác) thành 3 cơ sở.",
+    "tip": "3 = thực tiễn + lý luận + chủ quan."
+  },
+  {
+    "id": "c2-02",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Thân phụ của Hồ Chí Minh là ai? Cụ mất ở đâu?",
+    "correct_answer": "Cha: Nguyễn Sinh Sắc, mất ở Cao Lãnh (Đồng Tháp).",
+    "distractors": [
+      "Cha: Nguyễn Sinh Sắc, mất ở Kim Liên (Nghệ An).",
+      "Cha: Nguyễn Sinh Khiêm, mất ở Cao Lãnh (Đồng Tháp).",
+      "Cha: Nguyễn Sinh Sắc, mất ở Huế (Thừa Thiên)."
+    ],
+    "explanation": "Thân sinh của Bác là cụ Nguyễn Sinh Sắc, qua đời ở Cao Lãnh, Đồng Tháp; Nguyễn Sinh Khiêm là anh cả của Bác.",
+    "tip": null
+  },
+  {
+    "id": "c2-03",
+    "chapter": 2,
+    "type": "number",
+    "question": "Thân mẫu của Hồ Chí Minh là ai? Bà sinh được mấy người con, mất ở đâu, thọ bao nhiêu tuổi?",
+    "correct_answer": "Mẹ: Hoàng Thị Loan, 4 người con, mất ở Huế, thọ 33 tuổi.",
+    "distractors": [
+      "Mẹ: Hoàng Thị Loan, 4 người con, mất ở Huế, thọ 34 tuổi.",
+      "Mẹ: Hoàng Thị Loan, 3 người con, mất ở Huế, thọ 33 tuổi.",
+      "Mẹ: Hoàng Thị Loan, 4 người con, mất ở Nghệ An, thọ 33 tuổi."
+    ],
+    "explanation": "Theo tài liệu ôn tập và đề tham khảo (câu 9): bà Hoàng Thị Loan mất ở Huế, 33 tuổi.",
+    "tip": "Mẹ 33 tuổi – Huế."
+  },
+  {
+    "id": "c2-04",
+    "chapter": 2,
+    "type": "timeline",
+    "question": "Nguyễn Sinh Cung đổi tên thành Nguyễn Tất Thành vào năm nào?",
+    "correct_answer": "Năm 1901, khi cụ Nguyễn Sinh Sắc đậu Phó bảng.",
+    "distractors": [
+      "Năm 1905, khi cụ Nguyễn Sinh Sắc đậu Phó bảng.",
+      "Năm 1901, khi cụ Nguyễn Sinh Sắc đậu Tiến sĩ.",
+      "Năm 1911, khi cụ Nguyễn Sinh Sắc đậu Phó bảng."
+    ],
+    "explanation": "Năm 1901, cụ Nguyễn Sinh Sắc đậu Phó bảng, Bác được đặt tên Nguyễn Tất Thành (đề tham khảo câu 12 cũng chọn năm 1901).",
+    "tip": "Đậu Phó bảng 1901 → đổi tên 1901."
+  },
+  {
+    "id": "c2-05",
+    "chapter": 2,
+    "type": "timeline",
+    "question": "Cụ Nguyễn Sinh Sắc đậu Phó bảng vào năm nào?",
+    "correct_answer": "Năm 1901.",
+    "distractors": [
+      "Năm 1900.",
+      "Năm 1902.",
+      "Năm 1905."
+    ],
+    "explanation": "Cụ đậu Phó bảng năm 1901, cùng năm Bác đổi tên thành Nguyễn Tất Thành.",
+    "tip": "Cùng năm đổi tên: 1901."
+  },
+  {
+    "id": "c2-06",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Hồ Chí Minh sinh ra ở đâu?",
+    "correct_answer": "Làng Sen – Kim Liên – Nam Đàn – Nghệ An.",
+    "distractors": [
+      "Làng Sen – Kim Liên – Thanh Chương – Nghệ An.",
+      "Làng Sen – Kim Liên – Nam Đàn – Nghệ Tĩnh.",
+      "Làng Sen – Thanh Chương – Hà Tĩnh."
+    ],
+    "explanation": "Quê hương của Bác: Làng Sen, Kim Liên, Nam Đàn, Nghệ An (đề tham khảo câu 7).",
+    "tip": null
+  },
+  {
+    "id": "c2-07",
+    "chapter": 2,
+    "type": "timeline",
+    "question": "Thực dân Pháp nổ súng xâm lược Việt Nam vào năm nào, ở đâu?",
+    "correct_answer": "Năm 1858, nổ súng ở bán đảo Sơn Trà.",
+    "distractors": [
+      "Năm 1859, nổ súng ở bán đảo Sơn Trà.",
+      "Năm 1858, nổ súng ở cửa biển Thuận An.",
+      "Năm 1862, nổ súng ở bán đảo Sơn Trà."
+    ],
+    "explanation": "1858 Pháp nổ tiếng súng đầu tiên xâm lược Việt Nam ở bán đảo Sơn Trà, biến nước ta thành nước thuộc địa nửa phong kiến.",
+    "tip": "1858 – Sơn Trà."
+  },
+  {
+    "id": "c2-08",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Trong xã hội Việt Nam cuối thế kỷ XIX – đầu thế kỷ XX có hai mâu thuẫn cơ bản nào?",
+    "correct_answer": "Nông dân >< địa chủ phong kiến; toàn thể dân tộc Việt Nam >< thực dân Pháp xâm lược.",
+    "distractors": [
+      "Công nhân >< tư sản; toàn thể dân tộc Việt Nam >< thực dân Pháp xâm lược.",
+      "Nông dân >< địa chủ phong kiến; công nhân >< tư sản trong xã hội thuộc địa.",
+      "Tư sản >< địa chủ phong kiến; toàn thể dân tộc Việt Nam >< thực dân Pháp."
+    ],
+    "explanation": "Hai mâu thuẫn: nông dân với địa chủ phong kiến, và dân tộc với thực dân Pháp cùng tay sai (mâu thuẫn cơ bản, chủ yếu nhất) nên giải phóng dân tộc là nhu cầu hàng đầu.",
+    "tip": null
+  },
+  {
+    "id": "c2-09",
+    "chapter": 2,
+    "type": "number",
+    "question": "Dưới ách thống trị của thực dân Pháp, xã hội Việt Nam có mấy giai cấp?",
+    "correct_answer": "5 giai cấp: cũ (nông dân, địa chủ); mới (tư sản, tiểu tư sản, công nhân).",
+    "distractors": [
+      "5 giai cấp: cũ (nông dân, tư sản); mới (địa chủ, tiểu tư sản, công nhân).",
+      "5 giai cấp: cũ (nông dân, địa chủ, tiểu tư sản); mới (tư sản, công nhân).",
+      "4 giai cấp: cũ (nông dân, địa chủ); mới (tư sản, công nhân)."
+    ],
+    "explanation": "Có 5 giai cấp: hai giai cấp cũ (nông dân, địa chủ) và ba giai cấp mới (tư sản, tiểu tư sản, công nhân).",
+    "tip": "5 giai cấp = 2 cũ + 3 mới."
+  },
+  {
+    "id": "c2-10",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Các phong trào yêu nước nào dưới đây theo lập trường phong kiến?",
+    "correct_answer": "Phong trào Cần Vương (1885–1896) và khởi nghĩa Yên Thế (1884–1913).",
+    "distractors": [
+      "Phong trào Cần Vương (1885–1896) và phong trào Duy Tân (1906–1908).",
+      "Phong trào Đông Du (1906–1908) và khởi nghĩa Yên Thế (1884–1913).",
+      "Khởi nghĩa Yên Thế (1884–1913) và Việt Nam Quang Phục Hội (1912)."
+    ],
+    "explanation": "Cần Vương và Yên Thế (do Hoàng Hoa Thám lãnh đạo) theo hệ tư tưởng phong kiến, mang tính tự phát của nông dân và cuối cùng bị đàn áp.",
+    "tip": null
+  },
+  {
+    "id": "c2-11",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Các phong trào yêu nước nào dưới đây theo lập trường tư sản?",
+    "correct_answer": "Phong trào Đông Du, Duy Tân, Đông Kinh Nghĩa Thục và Việt Nam Quang Phục Hội.",
+    "distractors": [
+      "Phong trào Đông Du, Cần Vương, Đông Kinh Nghĩa Thục và Việt Nam Quang Phục Hội.",
+      "Phong trào Đông Du, Duy Tân, Yên Thế và Việt Nam Quang Phục Hội.",
+      "Phong trào Cần Vương, Duy Tân, Đông Kinh Nghĩa Thục và Yên Thế."
+    ],
+    "explanation": "Đông Du (Phan Bội Châu), Duy Tân (Phan Châu Trinh), Đông Kinh Nghĩa Thục (1907) và Việt Nam Quang Phục Hội (1912) thuộc hệ tư tưởng tư sản.",
+    "tip": null
+  },
+  {
+    "id": "c2-12",
+    "chapter": 2,
+    "type": "number",
+    "question": "Có mấy cơ sở lý luận hình thành tư tưởng Hồ Chí Minh?",
+    "correct_answer": "3 cơ sở: truyền thống dân tộc Việt Nam, tinh hoa văn hóa nhân loại, chủ nghĩa Mác – Lênin.",
+    "distractors": [
+      "3 cơ sở: truyền thống dân tộc Việt Nam, tinh hoa văn hóa phương Đông, chủ nghĩa Mác – Lênin.",
+      "3 cơ sở: chủ nghĩa yêu nước Việt Nam, tinh hoa văn hóa nhân loại, chủ nghĩa Mác – Lênin.",
+      "4 cơ sở: truyền thống dân tộc, tinh hoa văn hóa nhân loại, chủ nghĩa Mác – Lênin, chủ nghĩa Tam dân."
+    ],
+    "explanation": "Ba cơ sở lý luận: giá trị truyền thống dân tộc Việt Nam, tinh hoa văn hóa nhân loại (Đông – Tây) và chủ nghĩa Mác – Lênin (đề tham khảo câu 3).",
+    "tip": "3 cơ sở lý luận: dân tộc – nhân loại – Mác–Lênin."
+  },
+  {
+    "id": "c2-13",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Theo tư tưởng Hồ Chí Minh, ưu điểm lớn nhất của Nho giáo là gì?",
+    "correct_answer": "Sự tu dưỡng đạo đức cá nhân.",
+    "distractors": [
+      "Quản lý xã hội bằng đạo đức.",
+      "Tinh thần nhân nghĩa sâu sắc.",
+      "Tinh thần hiếu học, trọng lễ."
+    ],
+    "explanation": "Ưu điểm lớn nhất của học thuyết Khổng Tử (Nho giáo) là sự tu dưỡng đạo đức cá nhân (đề tham khảo câu 19).",
+    "tip": null
+  },
+  {
+    "id": "c2-14",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Theo tư tưởng Hồ Chí Minh, ưu điểm lớn nhất của Chúa Giêsu là gì?",
+    "correct_answer": "Lòng nhân ái cao cả (bác ái).",
+    "distractors": [
+      "Tinh thần từ bi, hỷ xả.",
+      "Tinh thần dân chủ, nhân đạo.",
+      "Đức hy sinh vì tín đồ."
+    ],
+    "explanation": "Hồ Chí Minh nhấn mạnh lòng bác ái, nhân ái cao cả của Chúa Giêsu (văn hóa phương Tây); từ bi, hỷ xả là của Phật giáo.",
+    "tip": null
+  },
+  {
+    "id": "c2-15",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Theo tư tưởng Hồ Chí Minh, ưu điểm lớn nhất của chủ nghĩa Tam dân của Tôn Trung Sơn là gì?",
+    "correct_answer": "Hợp với điều kiện, hoàn cảnh của nước ta.",
+    "distractors": [
+      "Độc lập dân tộc, dân quyền, dân sinh.",
+      "Phương pháp làm việc biện chứng, khoa học.",
+      "Tu dưỡng đạo đức cá nhân, sống nhân nghĩa."
+    ],
+    "explanation": "Theo ghi chú bài giảng, ưu điểm của chủ nghĩa Tam dân là phù hợp với điều kiện nước ta.",
+    "tip": null
+  },
+  {
+    "id": "c2-16",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Theo tư tưởng Hồ Chí Minh, ưu điểm lớn nhất của chủ nghĩa Mác – Lênin là gì?",
+    "correct_answer": "Phương pháp làm việc biện chứng.",
+    "distractors": [
+      "Bản chất cách mạng và triệt để.",
+      "Bản chất khoa học và nhân văn.",
+      "Chủ nghĩa nhân đạo triệt để."
+    ],
+    "explanation": "Bác đánh giá ưu điểm lớn nhất của chủ nghĩa Mác – Lênin là phương pháp làm việc biện chứng (đề tham khảo câu 18).",
+    "tip": null
+  },
+  {
+    "id": "c2-17",
+    "chapter": 2,
+    "type": "number",
+    "question": "Hồ Chí Minh bắt đầu tiếp cận văn hóa phương Tây khi nào?",
+    "correct_answer": "13 tuổi (khoảng năm 1903).",
+    "distractors": [
+      "15 tuổi (khoảng năm 1905).",
+      "11 tuổi (khoảng năm 1901).",
+      "17 tuổi (khoảng năm 1907)."
+    ],
+    "explanation": "Nguyễn Ái Quốc nhắc lại: khoảng 13 tuổi lần đầu nghe ba chữ tự do, bình đẳng, bác ái (~1903).",
+    "tip": "13 tuổi ≈ 1903."
+  },
+  {
+    "id": "c2-18",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Trong các cơ sở lý luận của tư tưởng Hồ Chí Minh, cơ sở nào quan trọng nhất?",
+    "correct_answer": "Chủ nghĩa Mác – Lênin (giữ vai trò quyết định).",
+    "distractors": [
+      "Giá trị truyền thống tốt đẹp của dân tộc Việt Nam.",
+      "Tinh hoa văn hóa nhân loại (cả Đông và Tây).",
+      "Nhân tố chủ quan: phẩm chất cá nhân của Bác."
+    ],
+    "explanation": "Chủ nghĩa Mác – Lênin trang bị thế giới quan, phương pháp luận khoa học để Người tìm ra con đường cứu nước nên giữ vai trò quyết định.",
+    "tip": null
+  },
+  {
+    "id": "c2-19",
+    "chapter": 2,
+    "type": "number",
+    "question": "Quá trình hình thành và phát triển tư tưởng Hồ Chí Minh trải qua mấy giai đoạn?",
+    "correct_answer": "5 giai đoạn.",
+    "distractors": [
+      "3 giai đoạn.",
+      "4 giai đoạn.",
+      "6 giai đoạn."
+    ],
+    "explanation": "Bảng 5 giai đoạn: trước 1911; 1911–1920; 1921–1930; 1930–1941; 1941–1969.",
+    "tip": "Mốc: 1911 – 1920 – 1930 – 1941 – 1969."
+  },
+  {
+    "id": "c2-20",
+    "chapter": 2,
+    "type": "timeline",
+    "question": "Giai đoạn hình thành tư tưởng yêu nước và chí hướng cách mạng diễn ra khi nào?",
+    "correct_answer": "Trước tháng 6/1911 (khi Bác còn ở trong nước).",
+    "distractors": [
+      "Từ năm 1911 đến năm 1920 (khi Bác ở nước ngoài).",
+      "Từ năm 1921 đến năm 1930 (khi Bác ở nước ngoài).",
+      "Trước tháng 6/1905 (khi Bác còn ở trong nước)."
+    ],
+    "explanation": "Giai đoạn 1 (1890–1911): Bác được nuôi dưỡng trong văn hóa gia đình, quê hương, dân tộc; ngày 5/6/1911 Người ra đi tìm đường cứu nước.",
+    "tip": "Giai đoạn 1 kết thúc ngày 5/6/1911."
+  },
+  {
+    "id": "c2-21",
+    "chapter": 2,
+    "type": "timeline",
+    "question": "Giai đoạn tìm tòi, khảo nghiệm, tìm ra con đường cứu nước diễn ra khi nào?",
+    "correct_answer": "Từ năm 1911 đến năm 1920.",
+    "distractors": [
+      "Từ năm 1911 đến năm 1925.",
+      "Từ năm 1921 đến năm 1930.",
+      "Từ năm 1930 đến năm 1941."
+    ],
+    "explanation": "Giai đoạn 2: ra đi 1911; 1919 gửi Yêu sách 8 điểm; 7/1920 đọc Luận cương của Lênin; 12/1920 tán thành Quốc tế Cộng sản.",
+    "tip": "1911 → 1920."
+  },
+  {
+    "id": "c2-22",
+    "chapter": 2,
+    "type": "timeline",
+    "question": "Giai đoạn hình thành cơ bản tư tưởng về con đường cách mạng Việt Nam diễn ra khi nào?",
+    "correct_answer": "Từ năm 1921 đến năm 1930.",
+    "distractors": [
+      "Từ năm 1911 đến năm 1920.",
+      "Từ năm 1921 đến năm 1925.",
+      "Từ năm 1930 đến năm 1941."
+    ],
+    "explanation": "Giai đoạn 3: Bản án chế độ thực dân Pháp (1925), Đường Kách mệnh (1927). Lưu ý: slide ghi 1920–1930, đáp án chuẩn theo tài liệu ôn tập là 1921–1930.",
+    "tip": "1921 → 1930 (vạch đường đi)."
+  },
+  {
+    "id": "c2-23",
+    "chapter": 2,
+    "type": "timeline",
+    "question": "Giai đoạn vượt qua khó khăn, thử thách, kiên trì đường lối, phương pháp cách mạng Việt Nam đúng đắn, sáng tạo diễn ra khi nào?",
+    "correct_answer": "Từ năm 1930 đến năm 1941.",
+    "distractors": [
+      "Từ năm 1921 đến năm 1930.",
+      "Từ năm 1930 đến năm 1945.",
+      "Từ năm 1941 đến năm 1969."
+    ],
+    "explanation": "Giai đoạn 4: khó khăn từ phía Đảng ta (bị hiểu sai) và từ Quốc tế Cộng sản (nghi ngờ); Người kiên trì lập trường, năm 1941 về nước trực tiếp lãnh đạo.",
+    "tip": "1930 → 1941 (về nước)."
+  },
+  {
+    "id": "c2-24",
+    "chapter": 2,
+    "type": "timeline",
+    "question": "Giai đoạn tư tưởng Hồ Chí Minh tiếp tục phát triển và hoàn thiện, soi đường cho sự nghiệp cách mạng của Đảng và nhân dân ta diễn ra khi nào?",
+    "correct_answer": "Từ năm 1941 đến năm 1969.",
+    "distractors": [
+      "Từ năm 1930 đến năm 1969.",
+      "Từ năm 1941 đến năm 1954.",
+      "Từ năm 1945 đến năm 1969."
+    ],
+    "explanation": "Giai đoạn 5 (1941–1969): Người trực tiếp chỉ đạo kháng chiến và kiến quốc, đưa nước ta vào con đường xây dựng chủ nghĩa xã hội, để lại Di chúc.",
+    "tip": "1941 (về nước) → 1969 (Người mất)."
+  },
+  {
+    "id": "c2-25",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Giai đoạn trước tháng 6/1911 là giai đoạn gì trong quá trình hình thành tư tưởng Hồ Chí Minh?",
+    "correct_answer": "Giai đoạn hình thành tư tưởng yêu nước và chí hướng cách mạng.",
+    "distractors": [
+      "Giai đoạn tìm tòi, khảo nghiệm, tìm ra con đường cứu nước.",
+      "Giai đoạn hình thành cơ bản tư tưởng về con đường cách mạng Việt Nam.",
+      "Giai đoạn vượt qua khó khăn, thử thách, kiên trì đường lối đúng đắn."
+    ],
+    "explanation": "Giai đoạn 1 (1890–1911): hình thành tư tưởng yêu nước và chí hướng tìm đường cứu nước mới.",
+    "tip": null
+  },
+  {
+    "id": "c2-26",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Giai đoạn từ năm 1911 đến năm 1920 là giai đoạn gì?",
+    "correct_answer": "Giai đoạn tìm tòi, khảo nghiệm, tìm ra con đường cứu nước.",
+    "distractors": [
+      "Giai đoạn hình thành tư tưởng yêu nước và chí hướng cách mạng.",
+      "Giai đoạn hình thành cơ bản tư tưởng về con đường cách mạng Việt Nam.",
+      "Giai đoạn tư tưởng Hồ Chí Minh tiếp tục phát triển và hoàn thiện."
+    ],
+    "explanation": "Giai đoạn 2: hình thành tư tưởng cứu nước, giải phóng dân tộc Việt Nam theo con đường cách mạng vô sản.",
+    "tip": null
+  },
+  {
+    "id": "c2-27",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Giai đoạn từ năm 1921 đến năm 1930 là giai đoạn gì?",
+    "correct_answer": "Giai đoạn hình thành cơ bản tư tưởng về con đường cách mạng Việt Nam (vạch đường đi).",
+    "distractors": [
+      "Giai đoạn tìm tòi, khảo nghiệm, tìm ra con đường cứu nước (vạch đường đi).",
+      "Giai đoạn vượt qua khó khăn, thử thách, giữ vững đường lối (vạch đường đi).",
+      "Giai đoạn hình thành tư tưởng yêu nước và chí hướng cách mạng (vạch đường đi)."
+    ],
+    "explanation": "Giai đoạn 3 là thời kỳ hoạt động lý luận và thực tiễn sôi nổi nhất: xác định con đường, mục tiêu, nhiệm vụ, đối tượng, lực lượng, phương pháp cách mạng.",
+    "tip": null
+  },
+  {
+    "id": "c2-28",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Giai đoạn từ năm 1930 đến năm 1941 là giai đoạn gì?",
+    "correct_answer": "Giai đoạn vượt qua khó khăn, thử thách, kiên trì đường lối, phương pháp cách mạng Việt Nam đúng đắn, sáng tạo.",
+    "distractors": [
+      "Giai đoạn hình thành cơ bản tư tưởng về con đường cách mạng Việt Nam, đúng đắn, sáng tạo.",
+      "Giai đoạn tìm tòi, khảo nghiệm, kiên trì đường lối, phương pháp cách mạng Việt Nam đúng đắn.",
+      "Giai đoạn tiếp tục phát triển, hoàn thiện, kiên trì đường lối cách mạng Việt Nam đúng đắn."
+    ],
+    "explanation": "Giai đoạn 4: Người gặp khó khăn từ phía Đảng ta và Quốc tế Cộng sản (khuynh hướng “tả”), vẫn kiên trì và trở về nước năm 1941.",
+    "tip": null
+  },
+  {
+    "id": "c2-29",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Giai đoạn từ năm 1941 đến năm 1969 là giai đoạn gì?",
+    "correct_answer": "Giai đoạn tư tưởng Hồ Chí Minh tiếp tục phát triển và hoàn thiện, soi đường cho sự nghiệp cách mạng của Đảng và nhân dân ta.",
+    "distractors": [
+      "Giai đoạn vượt qua khó khăn, thử thách, giữ vững đường lối, soi đường cho sự nghiệp cách mạng của Đảng và nhân dân ta.",
+      "Giai đoạn hình thành cơ bản tư tưởng về cách mạng Việt Nam, soi đường cho sự nghiệp cách mạng của Đảng và nhân dân ta.",
+      "Giai đoạn tìm tòi, khảo nghiệm con đường cứu nước, soi đường cho sự nghiệp cách mạng của Đảng và nhân dân ta."
+    ],
+    "explanation": "Giai đoạn 5: lãnh đạo Cách mạng Tháng Tám thành công, khai sinh chế độ dân chủ cộng hòa, kháng chiến và kiến quốc, để lại Di chúc.",
+    "tip": null
+  },
+  {
+    "id": "c2-30",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Tháng 7/1911, Nguyễn Tất Thành đến cảng nào ở Pháp?",
+    "correct_answer": "Cảng Mác-Xây (miền Nam nước Pháp).",
+    "distractors": [
+      "Cảng La-Ha-vơ (miền Bắc nước Pháp).",
+      "Cảng Đoong-kéc (miền Bắc nước Pháp).",
+      "Cảng Bốc-đô (miền Tây Nam nước Pháp)."
+    ],
+    "explanation": "Tháng 7/1911 Người đặt chân đến cảng Mác-Xây (đề tham khảo câu 31).",
+    "tip": null
+  },
+  {
+    "id": "c2-31",
+    "chapter": 2,
+    "type": "timeline",
+    "question": "Nguyễn Tất Thành lấy tên Nguyễn Ái Quốc vào năm nào?",
+    "correct_answer": "Năm 1919.",
+    "distractors": [
+      "Năm 1911.",
+      "Năm 1920.",
+      "Năm 1925."
+    ],
+    "explanation": "Năm 1919, khi gửi Yêu sách 8 điểm đến Hội nghị Véc-xây, Người ký tên Nguyễn Ái Quốc (đề tham khảo câu 13).",
+    "tip": "1919: Yêu sách 8 điểm = Nguyễn Ái Quốc."
+  },
+  {
+    "id": "c2-32",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Nội dung cốt lõi của bản Yêu sách 8 điểm đòi những quyền nào?",
+    "correct_answer": "2 quyền: tự do dân chủ và bình đẳng về pháp lý cho người An Nam như người Pháp.",
+    "distractors": [
+      "2 quyền: tự do dân chủ và bình đẳng dân tộc cho người An Nam như người Pháp.",
+      "2 quyền: tự do báo chí và bình đẳng về pháp lý cho người An Nam như người Pháp.",
+      "3 quyền: tự do dân chủ, bình đẳng về pháp lý và độc lập dân tộc cho người An Nam."
+    ],
+    "explanation": "Yêu sách 8 điểm (1919) đòi chính phủ Pháp quyền tự do, dân chủ và bình đẳng về pháp lý (đề tham khảo câu 16).",
+    "tip": null
+  },
+  {
+    "id": "c2-33",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Hồ Chí Minh lấy những tên nào khi hoạt động ở Trung Quốc?",
+    "correct_answer": "Lý Thụy, Tống Văn Sơ.",
+    "distractors": [
+      "Lý Thụy, Chín Thầu.",
+      "Tống Văn Sơ, Ông Ké.",
+      "Chín Thầu, Tống Văn Sơ."
+    ],
+    "explanation": "Theo tài liệu ôn tập, ở Trung Quốc Người dùng các tên Lý Thụy, Tống Văn Sơ; ở Thái Lan dùng Chín Thầu, Cúng Sáu Sáng; ở Cao Bằng dùng Ông Ké.",
+    "tip": null
+  },
+  {
+    "id": "c2-34",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Hồ Chí Minh lấy những tên nào khi hoạt động ở Thái Lan?",
+    "correct_answer": "Chín Thầu, Cúng Sáu Sáng.",
+    "distractors": [
+      "Chín Thầu, Lý Thụy.",
+      "Lý Thụy, Cúng Sáu Sáng.",
+      "Tống Văn Sơ, Chín Thầu."
+    ],
+    "explanation": "Theo tài liệu ôn tập, tên dùng ở Thái Lan là Chín Thầu, Cúng Sáu Sáng.",
+    "tip": null
+  },
+  {
+    "id": "c2-35",
+    "chapter": 2,
+    "type": "timeline",
+    "question": "Nguyễn Ái Quốc đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lênin vào thời gian nào?",
+    "correct_answer": "Tháng 7/1920.",
+    "distractors": [
+      "Tháng 6/1920.",
+      "Tháng 9/1920.",
+      "Tháng 12/1920."
+    ],
+    "explanation": "Tháng 7/1920 Người đọc Luận cương của Lênin và tìm thấy con đường giải phóng dân tộc (đề tham khảo câu 17).",
+    "tip": "Luận cương Lênin 7/1920 → bỏ phiếu 12/1920."
+  },
+  {
+    "id": "c2-36",
+    "chapter": 2,
+    "type": "timeline",
+    "question": "Nguyễn Ái Quốc bỏ phiếu tán thành Quốc tế Cộng sản và tham gia sáng lập Đảng Cộng sản Pháp vào thời gian nào?",
+    "correct_answer": "Tháng 12/1920.",
+    "distractors": [
+      "Tháng 7/1920.",
+      "Tháng 12/1919.",
+      "Tháng 12/1921."
+    ],
+    "explanation": "Tháng 12/1920, tại Đại hội Tours, Người bỏ phiếu tán thành Quốc tế Cộng sản (Quốc tế III) và tham gia sáng lập Đảng Cộng sản Pháp.",
+    "tip": "7/1920 đọc Luận cương → 12/1920 bỏ phiếu."
+  },
+  {
+    "id": "c2-37",
+    "chapter": 2,
+    "type": "timeline",
+    "question": "Giai đoạn vạch đường đi cho cách mạng Việt Nam bắt đầu khi nào?",
+    "correct_answer": "Khi tác phẩm Đường Kách mệnh (1927) ra đời.",
+    "distractors": [
+      "Khi Bản án chế độ thực dân Pháp (1925) ra đời.",
+      "Khi Hội Việt Nam Cách mạng Thanh niên thành lập.",
+      "Khi Đảng Cộng sản Việt Nam (1930) ra đời."
+    ],
+    "explanation": "Theo tài liệu ôn tập, giai đoạn “vạch đường đi” gắn với Đường Kách mệnh (1927), tác phẩm được coi là “sách giáo khoa” đầu tiên của cán bộ cách mạng.",
+    "tip": "Đường Kách mệnh 1927 = mốc “vạch đường”."
+  },
+  {
+    "id": "c2-38",
+    "chapter": 2,
+    "type": "timeline",
+    "question": "Hội Việt Nam Cách mạng Thanh niên được thành lập vào thời gian nào, ở đâu?",
+    "correct_answer": "Tháng 6/1925, tại Quảng Châu (Trung Quốc).",
+    "distractors": [
+      "Tháng 6/1927, tại Quảng Châu (Trung Quốc).",
+      "Tháng 6/1925, tại Hương Cảng (Trung Quốc).",
+      "Tháng 2/1930, tại Quảng Châu (Trung Quốc)."
+    ],
+    "explanation": "Hội Việt Nam Cách mạng Thanh niên thành lập 6/1925 ở Quảng Châu; Đảng Cộng sản Việt Nam thành lập 2/1930 ở Hương Cảng.",
+    "tip": "6/1925 Quảng Châu – 2/1930 Hương Cảng."
+  },
+  {
+    "id": "c2-39",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Tác phẩm bằng tiếng Pháp, gồm 12 chương, xuất bản năm 1925 của Nguyễn Ái Quốc là gì?",
+    "correct_answer": "Bản án chế độ thực dân Pháp.",
+    "distractors": [
+      "Cương lĩnh chính trị đầu tiên.",
+      "Luận cương tháng 10 năm 1930.",
+      "Sửa đổi lối làm việc (1947)."
+    ],
+    "explanation": "Bản án chế độ thực dân Pháp xuất bản lần đầu năm 1925 bằng tiếng Pháp (đề tham khảo câu 24).",
+    "tip": "Bản án 1925 – tiếng Pháp."
+  },
+  {
+    "id": "c2-40",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Khi xác định mục tiêu, phương hướng, nhiệm vụ cách mạng, Hồ Chí Minh coi vấn đề nào là quan trọng nhất?",
+    "correct_answer": "Giải phóng dân tộc là quan trọng nhất.",
+    "distractors": [
+      "Giải phóng giai cấp là quan trọng nhất.",
+      "Xây dựng chủ nghĩa xã hội là quan trọng nhất.",
+      "Đại đoàn kết dân tộc là quan trọng nhất."
+    ],
+    "explanation": "Theo tài liệu ôn tập (Chương 2 và Chương 5): giải phóng dân tộc là nhiệm vụ quan trọng nhất, còn đại đoàn kết dân tộc là nhiệm vụ hàng đầu.",
+    "tip": null
+  },
+  {
+    "id": "c2-41",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Hồ Chí Minh xác định lực lượng cách mạng là ai?",
+    "correct_answer": "Toàn thể dân tộc Việt Nam.",
+    "distractors": [
+      "Liên minh công nhân – nông dân.",
+      "Công nhân, nông dân, tiểu tư sản.",
+      "Giai cấp công nhân Việt Nam."
+    ],
+    "explanation": "Trong Cương lĩnh chính trị đầu tiên của Đảng, lực lượng cách mạng bao gồm cả dân tộc; công nhân, nông dân là động lực.",
+    "tip": null
+  },
+  {
+    "id": "c2-42",
+    "chapter": 2,
+    "type": "concept",
+    "question": "Nhờ sự giúp đỡ của luật sư nào, Hồ Chí Minh thoát khỏi nhà tù ở Hương Cảng?",
+    "correct_answer": "Luật sư Lô-Gio-Bai (Frank Loseby).",
+    "distractors": [
+      "Luật sư Xu-va-rin (Boris Souvarine).",
+      "Luật sư Ca-sanh (Marcel Cachin).",
+      "Luật sư Mô-ri-xơ (Maurice Thorez)."
+    ],
+    "explanation": "Theo tài liệu ôn tập, Người được luật sư Lô-Gio-Bai giúp đỡ để thoát khỏi nhà tù ở Hương Cảng.",
+    "tip": null
+  },
+  {
+    "id": "c3-01",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Nội dung cốt lõi trong tư tưởng Hồ Chí Minh là gì?",
+    "correct_answer": "Độc lập dân tộc gắn liền với chủ nghĩa xã hội.",
+    "distractors": [
+      "Độc lập dân tộc gắn liền với cách mạng vô sản.",
+      "Độc lập dân tộc gắn liền với sự lãnh đạo của Đảng.",
+      "Giải phóng dân tộc gắn liền với giải phóng giai cấp."
+    ],
+    "explanation": "Theo ghi chú bài giảng, nội dung cốt lõi của tư tưởng Hồ Chí Minh là độc lập dân tộc gắn liền với chủ nghĩa xã hội; vì chỉ có chủ nghĩa cộng sản mới đem lại độc lập, tự do thật sự cho dân tộc.",
+    "tip": null
+  },
+  {
+    "id": "c3-02",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Thực chất vấn đề dân tộc trong tư tưởng Hồ Chí Minh là vấn đề gì?",
+    "correct_answer": "Vấn đề dân tộc thuộc địa.",
+    "distractors": [
+      "Vấn đề dân tộc nói chung.",
+      "Vấn đề dân tộc phương Đông.",
+      "Vấn đề dân tộc tư sản."
+    ],
+    "explanation": "Cách mạng thuộc địa là nhân dân các nước thuộc địa đứng lên giành độc lập; vấn đề dân tộc trong tư tưởng Hồ Chí Minh thực chất là vấn đề dân tộc thuộc địa (đề tham khảo câu 26).",
+    "tip": null
+  },
+  {
+    "id": "c3-03",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Nội dung cốt lõi của vấn đề dân tộc thuộc địa là gì?",
+    "correct_answer": "Độc lập dân tộc.",
+    "distractors": [
+      "Giải phóng giai cấp.",
+      "Tự do, hạnh phúc.",
+      "Bình đẳng dân tộc."
+    ],
+    "explanation": "Cốt lõi của vấn đề dân tộc thuộc địa là độc lập dân tộc; độc lập phải gắn với tự do, hạnh phúc của nhân dân.",
+    "tip": null
+  },
+  {
+    "id": "c3-04",
+    "chapter": 3,
+    "type": "quote",
+    "question": "Điền vào chỗ trống: “Suốt đời tôi chỉ có một ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn …, dân ta được hoàn toàn …”",
+    "correct_answer": "Độc lập, tự do.",
+    "distractors": [
+      "Tự do, hạnh phúc.",
+      "Độc lập, dân chủ.",
+      "Tự do, bình đẳng."
+    ],
+    "explanation": "Đây là ham muốn tột bậc của Hồ Chí Minh khi trả lời các nhà báo (tháng 1/1946): nước ta hoàn toàn độc lập, dân ta hoàn toàn tự do, đồng bào ai cũng có cơm ăn áo mặc, ai cũng được học hành.",
+    "tip": null
+  },
+  {
+    "id": "c3-05",
+    "chapter": 3,
+    "type": "number",
+    "question": "Hồ Chí Minh đã đọc mấy bản tuyên ngôn, của những quốc gia nào?",
+    "correct_answer": "2 bản: của Mỹ (1776) và của Pháp (1791).",
+    "distractors": [
+      "2 bản: của Mỹ (1776) và của Pháp (1795).",
+      "2 bản: của Mỹ (1783) và của Pháp (1791).",
+      "2 bản: của Mỹ (1776) và của Anh (1791)."
+    ],
+    "explanation": "Theo tài liệu ôn tập, Người đã đọc 2 bản tuyên ngôn: Mỹ (1776) và Pháp (1791); đáp án giữ nguyên theo qa_raw (sách vở thường ghi Tuyên ngôn Nhân quyền Pháp là năm 1789).",
+    "tip": "2 bản: Mỹ 1776 – Pháp 1791."
+  },
+  {
+    "id": "c3-06",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Nội dung cốt lõi của Cương lĩnh chính trị đầu tiên của Đảng (tháng 2/1930) là gì?",
+    "correct_answer": "Đánh đổ đế quốc và phong kiến, làm cho Việt Nam hoàn toàn độc lập.",
+    "distractors": [
+      "Đánh đổ đế quốc và phong kiến, làm cho Việt Nam hoàn toàn tự do.",
+      "Đánh đổ đế quốc và tư sản, làm cho Việt Nam hoàn toàn độc lập.",
+      "Đánh đổ phong kiến và tư sản, làm cho Việt Nam hoàn toàn độc lập."
+    ],
+    "explanation": "Cương lĩnh tháng 2/1930 xác định hai việc: đánh đế quốc và phong kiến; làm cho Việt Nam hoàn toàn độc lập. Trong Cương lĩnh, Người xác định lực lượng cách mạng bao gồm cả dân tộc.",
+    "tip": null
+  },
+  {
+    "id": "c3-07",
+    "chapter": 3,
+    "type": "quote",
+    "question": "Câu “Quyền lợi dân tộc là cao hơn hết thảy” được Hồ Chí Minh đưa ra tại Hội nghị Trung ương lần thứ mấy?",
+    "correct_answer": "Hội nghị Trung ương lần thứ 8.",
+    "distractors": [
+      "Hội nghị Trung ương lần thứ 6.",
+      "Hội nghị Trung ương lần thứ 7.",
+      "Hội nghị Trung ương lần thứ 9."
+    ],
+    "explanation": "Theo tài liệu ôn tập, tư tưởng “quyền lợi dân tộc cao hơn hết thảy” được nêu ở Hội nghị 8.",
+    "tip": "Quyền lợi dân tộc cao hơn hết thảy → Hội nghị 8."
+  },
+  {
+    "id": "c3-08",
+    "chapter": 3,
+    "type": "quote",
+    "question": "Câu “Dù đốt cháy cả dãy Trường Sơn cũng quyết tâm giành cho được độc lập dân tộc…” được Hồ Chí Minh nói trong hoàn cảnh nào?",
+    "correct_answer": "Trong Cách mạng Tháng Tám năm 1945.",
+    "distractors": [
+      "Trong kháng chiến chống Pháp năm 1946.",
+      "Trong chiến tranh phá hoại năm 1966.",
+      "Trong Hội nghị Trung ương 8 năm 1941."
+    ],
+    "explanation": "Khi thời cơ cách mạng xuất hiện (tháng 8/1945), Người kêu gọi toàn dân đứng dậy tự giải phóng; quyết tâm giành độc lập thể hiện trong Cách mạng Tháng Tám.",
+    "tip": null
+  },
+  {
+    "id": "c3-09",
+    "chapter": 3,
+    "type": "timeline",
+    "question": "Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến vào ngày, tháng, năm nào?",
+    "correct_answer": "Ngày 19 tháng 12 năm 1946.",
+    "distractors": [
+      "Ngày 19 tháng 8 năm 1946.",
+      "Ngày 19 tháng 12 năm 1945.",
+      "Ngày 2 tháng 9 năm 1946."
+    ],
+    "explanation": "Ngày 19/12/1946 Người ra Lời kêu gọi toàn quốc kháng chiến; không nhầm với 2/9/1945 (đọc Tuyên ngôn độc lập).",
+    "tip": "19/12/1946 = toàn quốc kháng chiến."
+  },
+  {
+    "id": "c3-10",
+    "chapter": 3,
+    "type": "timeline",
+    "question": "Câu nói “Không có gì quý hơn độc lập, tự do” được Hồ Chí Minh nói vào thời điểm nào?",
+    "correct_answer": "Ngày 17/7/1966, khi Mỹ gây chiến tranh phá hoại miền Bắc lần thứ nhất.",
+    "distractors": [
+      "Ngày 17/7/1966, khi Mỹ gây chiến tranh phá hoại miền Bắc lần thứ hai.",
+      "Ngày 17/7/1965, khi Mỹ gây chiến tranh phá hoại miền Bắc lần thứ nhất.",
+      "Ngày 17/8/1966, khi Mỹ gây chiến tranh phá hoại miền Bắc lần thứ nhất."
+    ],
+    "explanation": "Ngày 17/7/1966, trước chiến tranh phá hoại lần thứ nhất của Mỹ ở miền Bắc, Người nói “Không có gì quý hơn độc lập, tự do”.",
+    "tip": "17/7/1966 – phá hoại lần I."
+  },
+  {
+    "id": "c3-11",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn giành thắng lợi phải theo con đường nào?",
+    "correct_answer": "Con đường cách mạng vô sản, theo Lênin.",
+    "distractors": [
+      "Con đường theo lập trường phong kiến.",
+      "Con đường theo lập trường tư sản.",
+      "Con đường quân chủ lập hiến, cải lương."
+    ],
+    "explanation": "Người rút ra: muốn cứu nước, giải phóng dân tộc không có con đường nào khác ngoài cách mạng vô sản; cách mạng tư sản là cách mạng không đến nơi (đề tham khảo câu 27).",
+    "tip": null
+  },
+  {
+    "id": "c3-12",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn giành thắng lợi phải do ai lãnh đạo?",
+    "correct_answer": "Đảng Cộng sản, đảng tiên phong của giai cấp công nhân, lãnh đạo.",
+    "distractors": [
+      "Đảng Cộng sản, đảng tiên phong của giai cấp nông dân, lãnh đạo.",
+      "Mặt trận dân tộc thống nhất, đại diện cho toàn dân tộc, lãnh đạo.",
+      "Giai cấp công nhân, không cần đảng tiên phong, trực tiếp lãnh đạo."
+    ],
+    "explanation": "Cách mạng giải phóng dân tộc trong thời đại mới phải do Đảng Cộng sản lãnh đạo: cách mạng trước hết phải có Đảng, và Đảng Cộng sản là người lãnh đạo duy nhất.",
+    "tip": null
+  },
+  {
+    "id": "c3-13",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn giành thắng lợi phải là sự nghiệp của ai, dựa trên cơ sở nào?",
+    "correct_answer": "Sự nghiệp đoàn kết toàn dân, trên cơ sở liên minh công – nông.",
+    "distractors": [
+      "Sự nghiệp riêng của giai cấp công nhân, trên cơ sở liên minh công – nông.",
+      "Sự nghiệp đoàn kết toàn dân, trên cơ sở liên minh công nhân – tư sản.",
+      "Sự nghiệp đoàn kết toàn dân, trên cơ sở liên minh nông dân – địa chủ."
+    ],
+    "explanation": "Lực lượng cách mạng bao gồm toàn dân tộc, lấy liên minh công – nông làm nền tảng; công nhân, nông dân là động lực của cách mạng.",
+    "tip": null
+  },
+  {
+    "id": "c3-14",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Trong các quan điểm về cách mạng giải phóng dân tộc, quan điểm nào được coi là sáng tạo nhất của Hồ Chí Minh?",
+    "correct_answer": "Cách mạng giải phóng dân tộc cần được tiến hành chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc.",
+    "distractors": [
+      "Cách mạng giải phóng dân tộc phải phụ thuộc, chờ cách mạng vô sản ở chính quốc thắng lợi trước rồi mới giành thắng lợi.",
+      "Cách mạng giải phóng dân tộc cần được tiến hành chủ động, sáng tạo và chỉ giành thắng lợi sau cách mạng vô sản ở chính quốc.",
+      "Cách mạng giải phóng dân tộc cần được tiến hành chủ động, sáng tạo và chỉ có thể giành thắng lợi đồng thời với cách mạng vô sản ở chính quốc."
+    ],
+    "explanation": "Theo Bác, quan hệ giữa hai cuộc cách mạng là bình đẳng (Lênin coi là lệ thuộc); cách mạng thuộc địa có thể thắng trước vì thuộc địa là nguồn sống của chủ nghĩa đế quốc. Minh chứng: Cách mạng Tháng Tám 1945.",
+    "tip": null
+  },
+  {
+    "id": "c3-15",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn giành được thắng lợi phải được thực hiện bằng con đường nào?",
+    "correct_answer": "Bạo lực cách mạng, kết hợp lực lượng chính trị của quần chúng với lực lượng vũ trang nhân dân.",
+    "distractors": [
+      "Cải lương, kết hợp lực lượng chính trị của quần chúng với lực lượng vũ trang nhân dân.",
+      "Bạo lực cách mạng, kết hợp lực lượng kinh tế của quần chúng với lực lượng vũ trang nhân dân.",
+      "Bạo lực cách mạng, kết hợp lực lượng chính trị của quần chúng với quân đội thường trực."
+    ],
+    "explanation": "Bạo lực cách mạng là phương thức chủ yếu để giành chính quyền; hình thái đặc sắc là toàn dân khởi nghĩa, kết hợp đấu tranh chính trị với đấu tranh vũ trang. Hòa bình “rất quý nhưng rất hiếm”.",
+    "tip": null
+  },
+  {
+    "id": "c3-16",
+    "chapter": 3,
+    "type": "number",
+    "question": "Hồ Chí Minh nêu mấy đặc trưng bản chất của chủ nghĩa xã hội?",
+    "correct_answer": "5 đặc trưng: chính trị, văn hóa, kinh tế, xã hội, con người.",
+    "distractors": [
+      "6 đặc trưng: chính trị, văn hóa, kinh tế, xã hội, con người, quốc tế.",
+      "4 đặc trưng: chính trị, văn hóa, kinh tế, xã hội.",
+      "5 đặc trưng: chính trị, văn hóa, kinh tế, xã hội, quan hệ quốc tế."
+    ],
+    "explanation": "Hồ Chí Minh nêu 5 đặc trưng (chính trị, văn hóa, kinh tế, xã hội, con người). Đặc trưng về quan hệ quốc tế chỉ được Cương lĩnh 1991 bổ sung (đề tham khảo câu 22).",
+    "tip": "HCM: 5 đặc trưng → 1991: 6 → Đại hội X/2011: 8."
+  },
+  {
+    "id": "c3-17",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Trong các đặc trưng sau, đặc trưng nào là đặc trưng về chính trị?",
+    "correct_answer": "CNXH là một chế độ do nhân dân làm chủ.",
+    "distractors": [
+      "CNXH là xã hội có nền kinh tế phát triển cao.",
+      "CNXH là một xã hội phát triển cao về văn hóa.",
+      "CNXH là một xã hội công bằng và hợp lý."
+    ],
+    "explanation": "Đặc trưng chính trị: CNXH là chế độ do nhân dân làm chủ.",
+    "tip": null
+  },
+  {
+    "id": "c3-18",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Trong các đặc trưng sau, đặc trưng nào là đặc trưng về kinh tế?",
+    "correct_answer": "CNXH là xã hội có nền kinh tế phát triển cao.",
+    "distractors": [
+      "CNXH là một chế độ do nhân dân làm chủ.",
+      "CNXH là một xã hội phát triển cao về văn hóa.",
+      "CNXH là công trình tập thể của nhân dân."
+    ],
+    "explanation": "Đặc trưng kinh tế: CNXH có nền kinh tế phát triển cao.",
+    "tip": null
+  },
+  {
+    "id": "c3-19",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Trong các đặc trưng sau, đặc trưng nào là đặc trưng về văn hóa?",
+    "correct_answer": "CNXH là một xã hội phát triển cao về văn hóa.",
+    "distractors": [
+      "CNXH là xã hội có nền kinh tế phát triển cao.",
+      "CNXH là một xã hội công bằng và hợp lý.",
+      "CNXH là công trình tập thể của nhân dân."
+    ],
+    "explanation": "Đặc trưng văn hóa: CNXH là xã hội phát triển cao về văn hóa.",
+    "tip": null
+  },
+  {
+    "id": "c3-20",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Trong các đặc trưng sau, đặc trưng nào là đặc trưng về xã hội?",
+    "correct_answer": "CNXH là một xã hội công bằng và hợp lý.",
+    "distractors": [
+      "CNXH là một chế độ do nhân dân làm chủ.",
+      "CNXH là một xã hội phát triển cao về văn hóa.",
+      "CNXH là công trình tập thể của nhân dân."
+    ],
+    "explanation": "Đặc trưng xã hội: CNXH là một xã hội công bằng và hợp lý.",
+    "tip": null
+  },
+  {
+    "id": "c3-21",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Trong các đặc trưng sau, đặc trưng nào là đặc trưng về con người, chủ thể xây dựng chủ nghĩa xã hội?",
+    "correct_answer": "CNXH là công trình tập thể của nhân dân.",
+    "distractors": [
+      "CNXH là một chế độ do nhân dân làm chủ.",
+      "CNXH là xã hội có nền kinh tế phát triển cao.",
+      "CNXH là một xã hội công bằng và hợp lý."
+    ],
+    "explanation": "Đặc trưng về con người: CNXH là công trình tập thể của nhân dân, do nhân dân xây dựng dưới sự lãnh đạo của Đảng.",
+    "tip": null
+  },
+  {
+    "id": "c3-22",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Trong sự nghiệp đổi mới đất nước, những văn kiện nào của Đảng đã bổ sung đặc trưng bản chất của chủ nghĩa xã hội?",
+    "correct_answer": "Cương lĩnh 1991, Đại hội X, Cương lĩnh bổ sung và phát triển 2011.",
+    "distractors": [
+      "Cương lĩnh 1991, Đại hội IX, Cương lĩnh bổ sung và phát triển 2011.",
+      "Cương lĩnh 1930, Đại hội X, Cương lĩnh bổ sung và phát triển 2011.",
+      "Cương lĩnh 1991, Đại hội VIII, Cương lĩnh bổ sung và phát triển 2011."
+    ],
+    "explanation": "Ba văn kiện bổ sung đặc trưng bản chất của CNXH: Cương lĩnh 1991, Đại hội X và Cương lĩnh bổ sung, phát triển 2011.",
+    "tip": null
+  },
+  {
+    "id": "c3-23",
+    "chapter": 3,
+    "type": "number",
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH (1991) nêu mấy đặc trưng bản chất của CNXH? Bổ sung đặc trưng thứ mấy?",
+    "correct_answer": "6 đặc trưng, bổ sung đặc trưng thứ 6: có quan hệ hữu nghị và hợp tác với nhân dân tất cả các nước trên thế giới.",
+    "distractors": [
+      "6 đặc trưng, bổ sung đặc trưng thứ 5: có quan hệ hữu nghị và hợp tác với nhân dân tất cả các nước trên thế giới.",
+      "6 đặc trưng, bổ sung đặc trưng thứ 6: có nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân.",
+      "5 đặc trưng, bổ sung đặc trưng thứ 6: có quan hệ hữu nghị và hợp tác với nhân dân tất cả các nước trên thế giới."
+    ],
+    "explanation": "Cương lĩnh 1991 nêu 6 đặc trưng, bổ sung đặc trưng thứ 6 về quan hệ quốc tế (đề tham khảo câu 37, đáp án D).",
+    "tip": "1991 → 6 đặc trưng, đặc trưng thứ 6 = quan hệ quốc tế."
+  },
+  {
+    "id": "c3-24",
+    "chapter": 3,
+    "type": "number",
+    "question": "Đại hội X nêu mấy đặc trưng bản chất của chủ nghĩa xã hội? Bổ sung đặc trưng nào?",
+    "correct_answer": "8 đặc trưng, bổ sung đặc trưng 1 và 7.",
+    "distractors": [
+      "8 đặc trưng, bổ sung đặc trưng 1 và 6.",
+      "8 đặc trưng, bổ sung đặc trưng 2 và 7.",
+      "6 đặc trưng, bổ sung đặc trưng 1 và 7."
+    ],
+    "explanation": "Đại hội X nêu 8 đặc trưng, bổ sung đặc trưng 1 (xã hội dân giàu, nước mạnh, công bằng, dân chủ, văn minh) và 7 (có nhà nước pháp quyền xã hội chủ nghĩa...).",
+    "tip": "Đại hội X → 8 đặc trưng, bổ sung 1 và 7."
+  },
+  {
+    "id": "c3-25",
+    "chapter": 3,
+    "type": "number",
+    "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH (bổ sung, phát triển 2011) nêu mấy đặc trưng bản chất của CNXH? Bổ sung đặc trưng thứ mấy?",
+    "correct_answer": "Nêu 8 đặc trưng, bổ sung đặc trưng 1 và 7.",
+    "distractors": [
+      "Nêu 7 đặc trưng, bổ sung đặc trưng 1 và 7.",
+      "Nêu 7 đặc trưng, bổ sung đặc trưng 1 và 6.",
+      "Nêu 5 đặc trưng, bổ sung đặc trưng 1 và 5."
+    ],
+    "explanation": "Đề tham khảo câu 39 chốt phương án C: 8 đặc trưng, bổ sung đặc trưng 1 và 7 (khớp qa_raw; ảnh đề có khoanh D nhưng đã quyết định giữ C theo tài liệu ôn tập).",
+    "tip": "2011 = 8 đặc trưng, bổ sung 1 và 7 (giống Đại hội X)."
+  },
+  {
+    "id": "c3-26",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Trong các đặc trưng sau, đặc trưng nào do Cương lĩnh bổ sung và phát triển 2011 trình bày?",
+    "correct_answer": "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh.",
+    "distractors": [
+      "Dân giàu, nước mạnh, độc lập, công bằng, văn minh.",
+      "Dân giàu, nước mạnh, dân chủ, tự do, văn minh.",
+      "Dân giàu, nước mạnh, đoàn kết, công bằng, văn minh."
+    ],
+    "explanation": "Đặc trưng thứ nhất được bổ sung: xã hội xã hội chủ nghĩa mà nhân dân ta xây dựng là xã hội dân giàu, nước mạnh, dân chủ, công bằng, văn minh.",
+    "tip": null
+  },
+  {
+    "id": "c3-27",
+    "chapter": 3,
+    "type": "number",
+    "question": "Hồ Chí Minh đã nêu mấy mục tiêu cụ thể của chủ nghĩa xã hội?",
+    "correct_answer": "Nêu 5 mục tiêu cụ thể.",
+    "distractors": [
+      "Nêu 3 mục tiêu cụ thể.",
+      "Nêu 4 mục tiêu cụ thể.",
+      "Nêu 6 mục tiêu cụ thể."
+    ],
+    "explanation": "Đáp án chuẩn là 5 mục tiêu cụ thể (qa_raw; đề tham khảo câu 38).",
+    "tip": "Đặc trưng HCM: 5 – Mục tiêu cụ thể: 5 – Hình thức sở hữu: 4."
+  },
+  {
+    "id": "c3-28",
+    "chapter": 3,
+    "type": "quote",
+    "question": "Điền vào chỗ trống: “Cán bộ là công bộc, là … của nhân dân”.",
+    "correct_answer": "Đầy tớ trung thành.",
+    "distractors": [
+      "Người đại diện trung thành.",
+      "Người lãnh đạo tận tụy.",
+      "Người dẫn đường tận tụy."
+    ],
+    "explanation": "Trong Di chúc, Người căn dặn Đảng phải xứng đáng vừa là người lãnh đạo vừa là người đầy tớ thật trung thành của nhân dân.",
+    "tip": null
+  },
+  {
+    "id": "c3-29",
+    "chapter": 3,
+    "type": "number",
+    "question": "Trong thời kỳ quá độ lên CNXH ở nước ta tồn tại mấy hình thức sở hữu?",
+    "correct_answer": "4 hình thức sở hữu.",
+    "distractors": [
+      "3 hình thức sở hữu.",
+      "5 hình thức sở hữu.",
+      "6 hình thức sở hữu."
+    ],
+    "explanation": "Đáp án chuẩn: trong thời kỳ quá độ tồn tại 4 hình thức sở hữu (qa_raw, mục Ôn tập).",
+    "tip": "4 hình thức sở hữu = 4 nguyên tắc xây dựng CNXH."
+  },
+  {
+    "id": "c3-30",
+    "chapter": 3,
+    "type": "quote",
+    "question": "Điền vào chỗ trống: Hồ Chí Minh cho rằng “Văn hóa phải … cho quốc dân đi”.",
+    "correct_answer": "Soi đường.",
+    "distractors": [
+      "Dẫn đường.",
+      "Mở đường.",
+      "Chỉ đường."
+    ],
+    "explanation": "Bác nói: “Văn hóa phải soi đường cho quốc dân đi”.",
+    "tip": null
+  },
+  {
+    "id": "c3-31",
+    "chapter": 3,
+    "type": "quote",
+    "question": "Điền vào chỗ trống: “Nói đến phụ nữ là nói đến …, xây dựng CNXH mà phụ nữ vẫn còn bị áp bức, bóc lột là xây dựng chỉ … mà thôi”.",
+    "correct_answer": "hơn một nửa xã hội; có một nửa.",
+    "distractors": [
+      "một phần ba xã hội; có một nửa.",
+      "hơn một nửa xã hội; có một phần ba.",
+      "toàn bộ xã hội; có một nửa."
+    ],
+    "explanation": "Theo tài liệu ôn tập, phụ nữ chiếm hơn một nửa xã hội; chưa giải phóng phụ nữ thì xây dựng CNXH mới chỉ được một nửa.",
+    "tip": null
+  },
+  {
+    "id": "c3-32",
+    "chapter": 3,
+    "type": "quote",
+    "question": "Điền vào chỗ trống: Hồ Chí Minh nói “Muốn có chủ nghĩa xã hội thì trước hết phải có … xã hội chủ nghĩa”.",
+    "correct_answer": "Con người.",
+    "distractors": [
+      "Nền kinh tế.",
+      "Chế độ chính trị.",
+      "Nền văn hóa."
+    ],
+    "explanation": "Muốn xây dựng CNXH trước hết phải có con người xã hội chủ nghĩa (có tư tưởng, đạo đức, lối sống, tác phong XHCN và năng lực làm chủ).",
+    "tip": null
+  },
+  {
+    "id": "c3-33",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Theo Hồ Chí Minh, động lực bao trùm (quan trọng nhất) để xây dựng chủ nghĩa xã hội là gì?",
+    "correct_answer": "Động lực con người.",
+    "distractors": [
+      "Động lực kinh tế.",
+      "Động lực văn hóa.",
+      "Động lực chính trị."
+    ],
+    "explanation": "Động lực của CNXH là mọi nhân tố thúc đẩy phát triển kinh tế – xã hội thông qua hoạt động của con người; động lực quan trọng nhất là con người.",
+    "tip": null
+  },
+  {
+    "id": "c3-34",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Theo tư tưởng Hồ Chí Minh, “giặc nội xâm” là những giặc nào?",
+    "correct_answer": "Tham ô, lãng phí, quan liêu.",
+    "distractors": [
+      "Tham ô, lãng phí, ngoại xâm.",
+      "Quan liêu, lãng phí, ngoại xâm.",
+      "Tham ô, quan liêu, bè phái."
+    ],
+    "explanation": "Trở lực khó khăn nhất đi lên CNXH là 3 loại giặc; “giặc nội xâm” là tham ô, lãng phí, quan liêu (đề tham khảo câu 1).",
+    "tip": null
+  },
+  {
+    "id": "c3-35",
+    "chapter": 3,
+    "type": "number",
+    "question": "Có mấy phương thức quá độ lên chủ nghĩa xã hội?",
+    "correct_answer": "2 phương thức: trực tiếp và gián tiếp.",
+    "distractors": [
+      "2 phương thức: trực tiếp và hòa bình.",
+      "2 phương thức: gián tiếp và bạo lực.",
+      "3 phương thức: trực tiếp, gián tiếp, tạm thời."
+    ],
+    "explanation": "Có 2 con đường đi lên CNXH: trực tiếp và gián tiếp; Việt Nam đi theo con đường gián tiếp, từ nông nghiệp lạc hậu bỏ qua chế độ tư bản chủ nghĩa.",
+    "tip": "Quá độ có 2 phương thức: trực tiếp – gián tiếp."
+  },
+  {
+    "id": "c3-36",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Độ dài của thời kỳ quá độ lên chủ nghĩa xã hội là thời kỳ như thế nào?",
+    "correct_answer": "Khó khăn, gian khổ, phức tạp.",
+    "distractors": [
+      "Khó khăn, gian khổ, ngắn ngủi.",
+      "Khó khăn, thuận lợi, phức tạp.",
+      "Gian khổ, phức tạp, nhanh chóng."
+    ],
+    "explanation": "Người nói tiến lên CNXH không thể một sớm một chiều; đây là thời kỳ khó khăn, gian khổ, phức tạp.",
+    "tip": null
+  },
+  {
+    "id": "c3-37",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Việt Nam đang ở thời điểm nào của thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "correct_answer": "Chặng tiếp theo của thời kỳ quá độ lên CNXH.",
+    "distractors": [
+      "Chặng đầu tiên của thời kỳ quá độ lên CNXH.",
+      "Chặng cuối cùng của thời kỳ quá độ lên CNXH.",
+      "Giai đoạn đã hoàn thành việc xây dựng CNXH."
+    ],
+    "explanation": "Theo tài liệu ôn tập, nước ta đang ở chặng tiếp theo của thời kỳ quá độ lên CNXH.",
+    "tip": null
+  },
+  {
+    "id": "c3-38",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Đặc điểm của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?",
+    "correct_answer": "Từ nông nghiệp lạc hậu, không qua giai đoạn TBCN mà tiến thẳng lên CNXH.",
+    "distractors": [
+      "Từ nông nghiệp lạc hậu, qua giai đoạn TBCN rồi mới tiến lên CNXH.",
+      "Từ công nghiệp phát triển, không qua giai đoạn TBCN mà tiến thẳng lên CNXH.",
+      "Từ nông nghiệp lạc hậu, bỏ qua hoàn toàn mọi thành tựu của CNTB để tiến lên CNXH."
+    ],
+    "explanation": "Việt Nam quá độ từ phong kiến lên CNXH, bỏ qua chế độ TBCN nhưng không bỏ qua hoàn toàn: vẫn tiếp thu những cái tốt đẹp.",
+    "tip": null
+  },
+  {
+    "id": "c3-39",
+    "chapter": 3,
+    "type": "concept",
+    "question": "Nhiệm vụ trọng tâm của thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+    "correct_answer": "Lấy xây dựng làm trọng tâm.",
+    "distractors": [
+      "Lấy cải tạo làm trọng tâm.",
+      "Lấy bảo vệ làm trọng tâm.",
+      "Lấy đấu tranh làm trọng tâm."
+    ],
+    "explanation": "Theo tài liệu ôn tập, nhiệm vụ trọng tâm của thời kỳ quá độ là lấy xây dựng làm trọng tâm.",
+    "tip": null
+  },
+  {
+    "id": "c3-40",
+    "chapter": 3,
+    "type": "number",
+    "question": "Hồ Chí Minh đã đề ra mấy nguyên tắc xây dựng chủ nghĩa xã hội trong thời kỳ quá độ?",
+    "correct_answer": "Hồ Chí Minh đã đề ra 04 nguyên tắc.",
+    "distractors": [
+      "Hồ Chí Minh đã đề ra 03 nguyên tắc.",
+      "Hồ Chí Minh đã đề ra 05 nguyên tắc.",
+      "Hồ Chí Minh đã đề ra 06 nguyên tắc."
+    ],
+    "explanation": "Đáp án chuẩn là 4 nguyên tắc xây dựng CNXH (qa_raw; đề tham khảo câu 20, đáp án B).",
+    "tip": "Xây dựng CNXH: 4 nguyên tắc."
+  },
+  {
+    "id": "c4-01",
+    "chapter": 4,
+    "type": "number",
+    "question": "Hồ Chí Minh nêu mấy nguyên tắc hoạt động, xây dựng Đảng?",
+    "correct_answer": "8 nguyên tắc.",
+    "distractors": [
+      "5 nguyên tắc.",
+      "7 nguyên tắc.",
+      "9 nguyên tắc."
+    ],
+    "explanation": "Đáp án chuẩn là 8 nguyên tắc hoạt động, xây dựng Đảng (qa_raw, mục Ôn tập). Ghi chú bài giảng chỉ liệt kê riêng 5 nguyên tắc tổ chức sinh hoạt Đảng, đừng nhầm hai con số này.",
+    "tip": "Đảng: 8 – Mặt trận: 4 – Đạo đức: 3."
+  },
+  {
+    "id": "c4-02",
+    "chapter": 4,
+    "type": "concept",
+    "question": "Nguyên tắc tổ chức của Đảng là nguyên tắc nào sau đây?",
+    "correct_answer": "Tập trung dân chủ (cơ bản nhất).",
+    "distractors": [
+      "Tập thể lãnh đạo, cá nhân phụ trách.",
+      "Tự phê bình và phê bình.",
+      "Kỷ luật nghiêm minh và tự giác."
+    ],
+    "explanation": "Tập trung dân chủ là nguyên tắc tổ chức, được ghi chú là nguyên tắc cơ bản nhất (đề tham khảo câu 21, đáp án A).",
+    "tip": null
+  },
+  {
+    "id": "c4-03",
+    "chapter": 4,
+    "type": "concept",
+    "question": "Nguyên tắc “tập thể lãnh đạo, cá nhân phụ trách” thuộc nhóm nguyên tắc nào?",
+    "correct_answer": "Nguyên tắc lãnh đạo.",
+    "distractors": [
+      "Nguyên tắc tổ chức.",
+      "Nguyên tắc sinh hoạt.",
+      "Nguyên tắc đoàn kết."
+    ],
+    "explanation": "Tập thể lãnh đạo, cá nhân phụ trách là nguyên tắc lãnh đạo (đề tham khảo câu 23, đáp án B); tập trung dân chủ là nguyên tắc tổ chức.",
+    "tip": null
+  },
+  {
+    "id": "c4-04",
+    "chapter": 4,
+    "type": "concept",
+    "question": "Nguyên tắc “tự phê bình và phê bình” thuộc nhóm nguyên tắc nào?",
+    "correct_answer": "Nguyên tắc sinh hoạt.",
+    "distractors": [
+      "Nguyên tắc tổ chức.",
+      "Nguyên tắc lãnh đạo.",
+      "Nguyên tắc đoàn kết."
+    ],
+    "explanation": "Tự phê bình và phê bình là nguyên tắc sinh hoạt Đảng; ghi chú bài giảng gọi đó là “vũ khí sắc bén nhất”.",
+    "tip": null
+  },
+  {
+    "id": "c4-05",
+    "chapter": 4,
+    "type": "concept",
+    "question": "Quy tắc nào sau đây là quy luật phát triển của Đảng?",
+    "correct_answer": "Tự phê bình và phê bình.",
+    "distractors": [
+      "Kỷ luật nghiêm minh và tự giác.",
+      "Đoàn kết, thống nhất trong Đảng.",
+      "Tập trung dân chủ."
+    ],
+    "explanation": "Theo tài liệu ôn tập, quy luật phát triển của Đảng là tự phê bình và phê bình.",
+    "tip": null
+  },
+  {
+    "id": "c4-06",
+    "chapter": 4,
+    "type": "timeline",
+    "question": "Cuộc Tổng tuyển cử đầu tiên của nước ta diễn ra khi nào?",
+    "correct_answer": "Ngày 6/1/1946.",
+    "distractors": [
+      "Ngày 6/1/1947.",
+      "Ngày 6/3/1946.",
+      "Ngày 6/1/1945."
+    ],
+    "explanation": "Tổng tuyển cử đầu tiên bầu Quốc hội của nước Việt Nam Dân chủ Cộng hòa diễn ra ngày 6/1/1946.",
+    "tip": "6/1/1946 Tổng tuyển cử → 1946 Hiến pháp đầu tiên."
+  },
+  {
+    "id": "c4-07",
+    "chapter": 4,
+    "type": "timeline",
+    "question": "Hiến pháp đầu tiên của nước ta ra đời khi nào?",
+    "correct_answer": "Năm 1946.",
+    "distractors": [
+      "Năm 1945.",
+      "Năm 1947.",
+      "Năm 1959."
+    ],
+    "explanation": "Hiến pháp đầu tiên ra đời năm 1946; Hiến pháp thứ hai năm 1959.",
+    "tip": "Hiến pháp: 1946 và 1959."
+  },
+  {
+    "id": "c4-08",
+    "chapter": 4,
+    "type": "number",
+    "question": "Theo Hồ Chí Minh, cán bộ, công chức phải qua kỳ thi tuyển mấy môn?",
+    "correct_answer": "6 môn: lịch sử, địa lý, chính trị, pháp luật, kinh tế, ngoại ngữ.",
+    "distractors": [
+      "6 môn: lịch sử, địa lý, chính trị, pháp luật, kinh tế, Anh văn.",
+      "6 môn: lịch sử, địa lý, chính trị, pháp luật, văn học, ngoại ngữ.",
+      "5 môn: lịch sử, địa lý, chính trị, pháp luật, ngoại ngữ."
+    ],
+    "explanation": "Đáp án chuẩn là 6 môn; đề tham khảo (câu 32) chọn phương án A: lịch sử, địa lý, chính trị, pháp luật, kinh tế, ngoại ngữ.",
+    "tip": "6 môn: Sử – Địa – Chính trị – Pháp luật – Kinh tế – Ngoại ngữ."
+  },
+  {
+    "id": "c5-01",
+    "chapter": 5,
+    "type": "quote",
+    "question": "Điền vào chỗ trống: Đại đoàn kết dân tộc là vấn đề có ý nghĩa … quyết định sự thành công của cách mạng.",
+    "correct_answer": "Chiến lược.",
+    "distractors": [
+      "Quan trọng.",
+      "Sách lược.",
+      "To lớn."
+    ],
+    "explanation": "Đại đoàn kết toàn dân tộc là vấn đề chiến lược, quyết định sự thành công của cách mạng (đề tham khảo câu 35).",
+    "tip": null
+  },
+  {
+    "id": "c5-02",
+    "chapter": 5,
+    "type": "concept",
+    "question": "Vấn đề nào sau đây được Hồ Chí Minh gọi là nhiệm vụ hàng đầu?",
+    "correct_answer": "Đại đoàn kết dân tộc.",
+    "distractors": [
+      "Giải phóng dân tộc.",
+      "Đoàn kết quốc tế.",
+      "Xây dựng Đảng."
+    ],
+    "explanation": "Đại đoàn kết dân tộc là mục tiêu, nhiệm vụ hàng đầu của cách mạng; còn giải phóng dân tộc là nhiệm vụ quan trọng nhất (đã hỏi ở Chương 2).",
+    "tip": null
+  },
+  {
+    "id": "c5-03",
+    "chapter": 5,
+    "type": "concept",
+    "question": "Chủ thể của đại đoàn kết dân tộc là ai?",
+    "correct_answer": "Toàn dân (mọi người dân).",
+    "distractors": [
+      "Giai cấp công nhân Việt Nam.",
+      "Liên minh công nhân – nông dân.",
+      "Đảng Cộng sản Việt Nam."
+    ],
+    "explanation": "Đại đoàn kết toàn dân tộc là đại đoàn kết toàn dân, tập hợp mọi người dân vào đấu tranh chung; “dân” vừa là mỗi con người cụ thể, vừa là đông đảo quần chúng.",
+    "tip": null
+  },
+  {
+    "id": "c5-04",
+    "chapter": 5,
+    "type": "concept",
+    "question": "Nền tảng của khối đại đoàn kết dân tộc trước Đại hội II (1951) là gì?",
+    "correct_answer": "Liên minh giữa công nhân và nông dân.",
+    "distractors": [
+      "Liên minh công – nông – lao động trí óc.",
+      "Liên minh công nhân – nông dân – tư sản.",
+      "Liên minh giữa công nhân và tiểu tư sản."
+    ],
+    "explanation": "Trước Đại hội II, nền tảng là liên minh công – nông; công nhân, nông dân là lực lượng trực tiếp tạo ra của cải, đông đảo nhất và bị áp bức nặng nề nhất.",
+    "tip": null
+  },
+  {
+    "id": "c5-05",
+    "chapter": 5,
+    "type": "concept",
+    "question": "Nền tảng của khối đại đoàn kết dân tộc sau Đại hội II (1951) là gì?",
+    "correct_answer": "Liên minh công – nông và lao động trí óc.",
+    "distractors": [
+      "Liên minh công – nông và giai cấp tư sản.",
+      "Liên minh công nhân và lao động trí óc.",
+      "Liên minh nông dân và lao động trí óc."
+    ],
+    "explanation": "Từ Đại hội II (1951), nền tảng được mở rộng: liên minh công – nông và lao động trí óc (đề tham khảo câu 10 hỏi cùng nội dung).",
+    "tip": null
+  },
+  {
+    "id": "c5-06",
+    "chapter": 5,
+    "type": "number",
+    "question": "Hồ Chí Minh nêu mấy điều kiện (phương thức) để đoàn kết dân tộc mà Đảng ta xem là giải pháp?",
+    "correct_answer": "3 điều kiện (phương thức).",
+    "distractors": [
+      "2 điều kiện (phương thức).",
+      "4 điều kiện (phương thức).",
+      "5 điều kiện (phương thức)."
+    ],
+    "explanation": "Đáp án chuẩn là 3 điều kiện (phương thức) đoàn kết dân tộc (qa_raw, mục Ôn tập).",
+    "tip": "Điều kiện đoàn kết dân tộc: 3 – nguyên tắc Mặt trận: 4."
+  },
+  {
+    "id": "c5-07",
+    "chapter": 5,
+    "type": "concept",
+    "question": "Tổ chức mang tính mặt trận dân tộc thống nhất đầu tiên là tổ chức nào?",
+    "correct_answer": "Hội Phản đế đồng minh Đông Dương.",
+    "distractors": [
+      "Hội Việt Nam Cách mạng Thanh niên.",
+      "Mặt trận Dân chủ Đông Dương.",
+      "Mặt trận dân tộc thống nhất phản đế."
+    ],
+    "explanation": "Theo tài liệu ôn tập, tổ chức mang tính mặt trận dân tộc thống nhất đầu tiên là Hội Phản đế đồng minh Đông Dương.",
+    "tip": null
+  },
+  {
+    "id": "c5-08",
+    "chapter": 5,
+    "type": "concept",
+    "question": "Mặt trận đoàn kết toàn dân đưa đến thắng lợi của Cách mạng Tháng Tám 1945 là mặt trận nào?",
+    "correct_answer": "Mặt trận Việt Minh.",
+    "distractors": [
+      "Mặt trận Liên Việt.",
+      "Mặt trận Phản đế.",
+      "Mặt trận Tổ quốc Việt Nam."
+    ],
+    "explanation": "Mặt trận Việt Minh đoàn kết toàn dân đưa đến thắng lợi của Cách mạng Tháng Tám 1945; Liên Việt gắn với thắng lợi Điện Biên Phủ.",
+    "tip": null
+  },
+  {
+    "id": "c5-09",
+    "chapter": 5,
+    "type": "concept",
+    "question": "Mặt trận đoàn kết toàn dân đưa đến thắng lợi Điện Biên Phủ (1954) là mặt trận nào?",
+    "correct_answer": "Mặt trận Liên Việt.",
+    "distractors": [
+      "Mặt trận Việt Minh.",
+      "Mặt trận Giải phóng.",
+      "Mặt trận Tổ quốc Việt Nam."
+    ],
+    "explanation": "Theo tài liệu ôn tập: Việt Minh gắn với Cách mạng Tháng Tám 1945; Liên Việt gắn với Điện Biên Phủ 1954.",
+    "tip": null
+  },
+  {
+    "id": "c5-10",
+    "chapter": 5,
+    "type": "concept",
+    "question": "Mặt trận nào được thành lập ở miền Nam Việt Nam?",
+    "correct_answer": "Mặt trận Giải phóng miền Nam Việt Nam.",
+    "distractors": [
+      "Mặt trận Tổ quốc miền Nam Việt Nam.",
+      "Mặt trận Liên Việt miền Nam Việt Nam.",
+      "Mặt trận Việt Minh miền Nam Việt Nam."
+    ],
+    "explanation": "Ở miền Nam, mặt trận đoàn kết toàn dân là Mặt trận Giải phóng miền Nam Việt Nam.",
+    "tip": null
+  },
+  {
+    "id": "c5-11",
+    "chapter": 5,
+    "type": "number",
+    "question": "Hồ Chí Minh nêu mấy nguyên tắc xây dựng Mặt trận dân tộc thống nhất?",
+    "correct_answer": "4 nguyên tắc.",
+    "distractors": [
+      "3 nguyên tắc.",
+      "5 nguyên tắc.",
+      "8 nguyên tắc."
+    ],
+    "explanation": "Mặt trận dân tộc thống nhất có 4 nguyên tắc (đừng nhầm với 8 nguyên tắc xây dựng Đảng hay 3 nguyên tắc xây dựng đạo đức).",
+    "tip": "Mặt trận: 4 – Đạo đức: 3 – Đảng: 8."
+  },
+  {
+    "id": "c5-12",
+    "chapter": 5,
+    "type": "concept",
+    "question": "Nguyên tắc nào sau đây là nguyên tắc xây dựng và hoạt động của Mặt trận dân tộc thống nhất?",
+    "correct_answer": "Xây dựng trên nền tảng khối liên minh công – nông – trí thức, đặt dưới sự lãnh đạo của Đảng.",
+    "distractors": [
+      "Xây dựng trên nền tảng khối liên minh công – nông – tư sản, đặt dưới sự lãnh đạo của Đảng.",
+      "Xây dựng trên nền tảng khối liên minh công – nông – trí thức, hoạt động độc lập với Đảng.",
+      "Xây dựng trên nền tảng khối liên minh công – nông – trí thức, hoạt động theo tập trung dân chủ."
+    ],
+    "explanation": "Theo ghi chú bài giảng, 4 nguyên tắc của Mặt trận: (1) nền tảng liên minh công – nông – trí thức dưới sự lãnh đạo của Đảng; (2) xuất phát từ mục tiêu chung; (3) hiệp thương dân chủ; (4) đoàn kết chặt chẽ, lâu dài, chân thành. Số lượng nguyên tắc (4) được hỏi ở câu ngay trước.",
+    "tip": null
+  },
+  {
+    "id": "c6-01",
+    "chapter": 6,
+    "type": "quote",
+    "question": "Điền vào chỗ trống: “Cũng như sông thì có nguồn mới có nước, không có nguồn thì sông cạn. Cây phải có gốc, không có gốc thì cây héo. Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không … được nhân dân.”",
+    "correct_answer": "Lãnh đạo.",
+    "distractors": [
+      "Kính trọng.",
+      "Tin cậy.",
+      "Ủng hộ."
+    ],
+    "explanation": "Đạo đức là cái gốc của người cách mạng; thiếu đạo đức thì dù tài giỏi cũng không lãnh đạo được nhân dân (đề tham khảo câu 2).",
+    "tip": null
+  },
+  {
+    "id": "c6-02",
+    "chapter": 6,
+    "type": "quote",
+    "question": "Điền vào chỗ trống: “Người cách mạng thì phải có … mới hoàn thành được …”.",
+    "correct_answer": "đạo đức cách mạng; nhiệm vụ cách mạng.",
+    "distractors": [
+      "đạo đức cách mạng; nhiệm vụ giải phóng.",
+      "tài năng cách mạng; nhiệm vụ cách mạng.",
+      "ý chí cách mạng; nhiệm vụ cách mạng."
+    ],
+    "explanation": "Người cách mạng phải có đạo đức cách mạng thì mới hoàn thành được nhiệm vụ cách mạng; đạo đức là cái gốc.",
+    "tip": null
+  },
+  {
+    "id": "c6-03",
+    "chapter": 6,
+    "type": "quote",
+    "question": "Điền vào chỗ trống: “Cái đức sẽ sinh ra cái …”.",
+    "correct_answer": "Trí.",
+    "distractors": [
+      "Tài.",
+      "Liêm.",
+      "Chính."
+    ],
+    "explanation": "Theo tài liệu ôn tập, “cái đức sẽ sinh ra cái trí” (đề tham khảo câu 8).",
+    "tip": null
+  },
+  {
+    "id": "c6-04",
+    "chapter": 6,
+    "type": "quote",
+    "question": "Điền vào chỗ trống: “Có tài mà không có đức là người … Có đức mà không có tài thì …”.",
+    "correct_answer": "vô dụng; làm việc gì cũng khó.",
+    "distractors": [
+      "có hại; làm việc gì cũng khó.",
+      "vô dụng; làm việc gì cũng hỏng.",
+      "vô dụng; chẳng làm được việc gì."
+    ],
+    "explanation": "Có tài mà không có đức là người vô dụng; có đức mà không có tài thì làm việc gì cũng khó.",
+    "tip": null
+  },
+  {
+    "id": "c6-05",
+    "chapter": 6,
+    "type": "number",
+    "question": "Hồ Chí Minh nêu mấy phẩm chất (chuẩn mực) đạo đức?",
+    "correct_answer": "4 phẩm chất.",
+    "distractors": [
+      "3 phẩm chất.",
+      "5 phẩm chất.",
+      "6 phẩm chất."
+    ],
+    "explanation": "Có 4 phẩm chất: trung với nước hiếu với dân; yêu thương con người, sống có tình nghĩa; cần, kiệm, liêm, chính, chí công vô tư; tinh thần quốc tế trong sáng (đề tham khảo câu 6, 33).",
+    "tip": "4 phẩm chất ≠ 3 nguyên tắc."
+  },
+  {
+    "id": "c6-06",
+    "chapter": 6,
+    "type": "concept",
+    "question": "Trong các phẩm chất đạo đức, phẩm chất nào cao nhất, bao trùm, chi phối các phẩm chất khác?",
+    "correct_answer": "Trung với nước, hiếu với dân.",
+    "distractors": [
+      "Thương yêu con người, có tình nghĩa.",
+      "Cần, kiệm, liêm, chính.",
+      "Có tinh thần quốc tế trong sáng."
+    ],
+    "explanation": "Phẩm chất quan trọng nhất, bao trùm nhất là “Trung với nước, hiếu với dân” (đề tham khảo câu 33, đáp án A).",
+    "tip": null
+  },
+  {
+    "id": "c6-07",
+    "chapter": 6,
+    "type": "concept",
+    "question": "Trong các phẩm chất đạo đức, phẩm chất nào gắn liền với hoạt động hằng ngày?",
+    "correct_answer": "Cần, kiệm, liêm, chính.",
+    "distractors": [
+      "Trung với nước, hiếu với dân.",
+      "Thương yêu con người.",
+      "Tinh thần quốc tế trong sáng."
+    ],
+    "explanation": "Cần, kiệm, liêm, chính (đầy đủ là cần, kiệm, liêm, chính, chí công vô tư) gắn với hoạt động hằng ngày, nhất là của cán bộ, đảng viên (đề tham khảo câu 34, đáp án C).",
+    "tip": null
+  },
+  {
+    "id": "c6-08",
+    "chapter": 6,
+    "type": "number",
+    "question": "Hồ Chí Minh nêu mấy nguyên tắc xây dựng đạo đức?",
+    "correct_answer": "3 nguyên tắc.",
+    "distractors": [
+      "2 nguyên tắc.",
+      "4 nguyên tắc.",
+      "5 nguyên tắc."
+    ],
+    "explanation": "3 nguyên tắc: nói đi đôi với làm; xây đi đôi với chống; tu dưỡng đạo đức suốt đời (đề tham khảo câu 15).",
+    "tip": "Đạo đức: 3 nguyên tắc – Mặt trận dân tộc thống nhất: 4 nguyên tắc."
+  },
+  {
+    "id": "c6-09",
+    "chapter": 6,
+    "type": "concept",
+    "question": "Trong các nguyên tắc xây dựng đạo đức, nguyên tắc nào quan trọng nhất?",
+    "correct_answer": "Nói đi đôi với làm.",
+    "distractors": [
+      "Xây đi đôi với chống.",
+      "Tu dưỡng đạo đức suốt đời.",
+      "Học đi đôi với hành."
+    ],
+    "explanation": "Nguyên tắc quan trọng nhất là nói đi đôi với làm, nêu gương về đạo đức: “Một tấm gương sống còn có giá trị hơn 100 bài diễn văn”.",
+    "tip": null
+  },
+  {
+    "id": "c6-10",
+    "chapter": 6,
+    "type": "concept",
+    "question": "Điền vào chỗ trống: “Xây dựng đạo đức đi đôi với …”.",
+    "correct_answer": "Chống thói hư, tật xấu, suy thoái.",
+    "distractors": [
+      "Chống ngoại xâm, bảo vệ độc lập.",
+      "Phát triển kinh tế, nâng cao dân trí.",
+      "Xây dựng văn hóa, giữ gìn bản sắc."
+    ],
+    "explanation": "Nguyên tắc “xây đi đôi với chống”: để xây và chống có kết quả phải tạo thành phong trào quần chúng rộng rãi.",
+    "tip": null
+  }
+]
