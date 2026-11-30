@@ -2,17 +2,14 @@ import { useEffect, useState } from 'react'
 import {
   ArrowLeft,
   ArrowRight,
-  CheckCircle2,
   Clock,
   Flag,
   LayoutGrid,
   ListChecks,
-  Lightbulb,
   Send,
   Shuffle,
-  XCircle,
-  Zap,
 } from 'lucide-react'
+import ReviewItem from './ReviewItem.jsx'
 import { Badge, Button, Card, Chip, Modal } from './ui.jsx'
 import { EXAM_MINUTES, EXAM_SIZE, buildExamItems, formatScore, getQuestion } from '../lib/questions.js'
 import { clearExam, gradeExam, patchExam, startExam, submitExam, useAppState } from '../lib/store.js'
@@ -353,7 +350,7 @@ function ExamResult({ session }) {
           <span className="text-rose-600 dark:text-rose-400">Sai {g.wrong}</span>
           <span className="text-slate-500">Bỏ trống {g.blank}</span>
         </div>
-        <p className="text-xs text-slate-500 dark:text-slate-400">Các câu làm sai đã được thêm vào Kho câu hay sai.</p>
+        <p className="text-xs text-slate-500 dark:text-slate-400">Kết quả lần thi này đã được lưu ở tab Câu sai (có thể xóa ở đó).</p>
       </Card>
 
       <div className="flex gap-2">
@@ -383,60 +380,5 @@ function ExamResult({ session }) {
         Làm đề khác
       </Button>
     </div>
-  )
-}
-
-function ReviewItem({ n, it, picked }) {
-  const q = getQuestion(it.key)
-  const blank = picked === undefined
-  const ok = !blank && picked === it.correctIndex
-  return (
-    <Card className="space-y-2.5">
-      <div className="flex items-center justify-between gap-2">
-        <span className="flex items-center gap-1.5 text-sm font-bold">
-          {ok ? (
-            <CheckCircle2 size={16} className="text-emerald-500" aria-hidden />
-          ) : (
-            <XCircle size={16} className="text-rose-500" aria-hidden />
-          )}
-          Câu {n}
-        </span>
-        {blank ? <Badge>Bỏ trống</Badge> : ok ? <Badge tone="emerald">Đúng</Badge> : <Badge tone="rose">Sai</Badge>}
-      </div>
-      <p className="font-semibold leading-snug text-slate-900 dark:text-slate-50">{q.question}</p>
-      <ul className="space-y-1.5">
-        {it.options.map((text, i) => {
-          const isCorrect = i === it.correctIndex
-          const isPicked = i === picked
-          const style = isCorrect
-            ? 'border-emerald-500 bg-emerald-50 text-emerald-950 dark:border-emerald-400/70 dark:bg-emerald-500/15 dark:text-emerald-100'
-            : isPicked
-              ? 'border-rose-500 bg-rose-50 text-rose-950 dark:border-rose-400/70 dark:bg-rose-500/15 dark:text-rose-100'
-              : 'border-slate-200 text-slate-600 dark:border-slate-700 dark:text-slate-400'
-          return (
-            <li key={i} className={`flex gap-2 rounded-lg border px-3 py-2 text-sm leading-snug ${style}`}>
-              <b className="shrink-0">{LETTERS[i]}.</b>
-              <span className="flex-1">{text}</span>
-              {isPicked && <span className="shrink-0 text-xs font-semibold">Bạn chọn</span>}
-              {isCorrect && !isPicked && <span className="shrink-0 text-xs font-semibold">Đáp án đúng</span>}
-            </li>
-          )
-        })}
-      </ul>
-      {q.explanation && (
-        <div className="flex gap-2 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
-          <Lightbulb size={16} className="mt-0.5 shrink-0 text-amber-500" aria-hidden />
-          <p>{q.explanation}</p>
-        </div>
-      )}
-      {q.tip && (
-        <div className="flex gap-2 text-sm leading-relaxed text-amber-900 dark:text-amber-200">
-          <Zap size={16} className="mt-0.5 shrink-0 text-amber-500" aria-hidden />
-          <p>
-            <b>Mẹo nhớ:</b> {q.tip}
-          </p>
-        </div>
-      )}
-    </Card>
   )
 }

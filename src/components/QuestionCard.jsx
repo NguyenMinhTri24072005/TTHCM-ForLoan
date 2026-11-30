@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { ArrowRight, Lightbulb, Zap } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
+import ExplanationPanel from './ExplanationPanel.jsx'
 import { Badge, Button } from './ui.jsx'
 import { CHAPTER_TITLES, TYPE_LABELS, shuffledOptions } from '../lib/questions.js'
 
@@ -57,10 +58,9 @@ export default function QuestionCard({ q, previous, onAnswer, onNext, nextLabel 
   return (
     <div className="space-y-3">
       <div className="flex flex-wrap items-center gap-2">
+        {q.source === 'past' && <Badge tone="indigo">Đề thi · câu {q.examNo}</Badge>}
         {q.chapter && <Badge tone="teal">Chương {q.chapter}</Badge>}
-        <Badge tone={q.type === 'number' || q.type === 'timeline' ? 'amber' : q.type === 'past' ? 'indigo' : 'slate'}>
-          {TYPE_LABELS[q.type]}
-        </Badge>
+        <Badge tone={q.type === 'number' || q.type === 'timeline' ? 'amber' : 'slate'}>{TYPE_LABELS[q.type]}</Badge>
         {q.chapter && <span className="hidden truncate text-xs text-slate-500 sm:inline dark:text-slate-400">{CHAPTER_TITLES[q.chapter]}</span>}
       </div>
 
@@ -115,24 +115,7 @@ export default function QuestionCard({ q, previous, onAnswer, onNext, nextLabel 
           <p className={`text-sm font-bold ${wasCorrect ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}`}>
             {picked === -1 ? (wasCorrect ? 'Bạn đã trả lời đúng câu này.' : 'Bạn đã trả lời sai câu này.') : wasCorrect ? 'Chính xác!' : 'Chưa đúng'}
           </p>
-          {q.explanation && (
-            <div className="flex gap-2.5 text-sm leading-relaxed">
-              <Lightbulb size={18} className="mt-0.5 shrink-0 text-amber-500" aria-hidden />
-              <div>
-                <div className="font-semibold text-slate-900 dark:text-slate-100">Giải thích</div>
-                <p className="text-slate-700 dark:text-slate-300">{q.explanation}</p>
-              </div>
-            </div>
-          )}
-          {q.tip && (
-            <div className="flex gap-2.5 rounded-xl bg-amber-50 p-3 text-sm leading-relaxed dark:bg-amber-500/10">
-              <Zap size={18} className="mt-0.5 shrink-0 text-amber-500" aria-hidden />
-              <div>
-                <div className="font-semibold text-amber-900 dark:text-amber-300">Mẹo nhớ</div>
-                <p className="text-amber-950 dark:text-amber-100/90">{q.tip}</p>
-              </div>
-            </div>
-          )}
+          <ExplanationPanel q={q} />
         </div>
       )}
 

@@ -13,14 +13,24 @@
       "4": "đề tham khảo 1.jpg"
     },
     "answerSourceLegend": {
-      "circled": "Đáp án được khoanh tay trên ảnh đề (chỉ có ở trang 4: câu 33, 34, 39, 40)",
-      "notes": "Đáp án suy ra từ tài liệu ôn tập (qa_raw.md / lecture_notes.md) vì ảnh không khoanh"
+      "circled": "Đáp án từng được khoanh tay trên ảnh đề (câu 33, 34, 40). Chỉ là lưu vết; đáp án đã được kiểm định độc lập.",
+      "notes": "Đáp án suy ra từ tài liệu ôn tập (qa_raw.md / lecture_notes.md)"
     },
-    "caveat": "Ảnh các trang 1-3 không có dấu khoanh đáp án. Câu 39: ảnh khoanh D nhưng tài liệu ôn tập ghi 8 đặc trưng, bổ sung đặc trưng 1 và 7 (C) - xem trường note."
+    "caveat": "Đáp án đã được kiểm định độc lập (xem verification từng câu). Câu 22 và 38 theo Giáo trình 2021 (4), khác tài liệu giảng viên (5); câu 32 chưa có nguồn độc lập; câu 8, 10, 40 chỉ xác nhận một phần.",
+    "verification": {
+      "method": "Đối chiếu độc lập từng câu với Giáo trình TTHCM 2021, qa_raw.md, lecture_notes.md và tra cứu web; không dùng nét khoanh trong ảnh.",
+      "statusLegend": {
+        "verified": "Khớp mọi nguồn đã đối chiếu",
+        "partial": "Khớp tài liệu giảng viên; nguồn độc lập chỉ xác nhận một phần hoặc là nguồn thứ cấp",
+        "textbook-key": "Đáp án theo Giáo trình 2021, KHÁC tài liệu giảng viên là 5 (câu 22, 38)",
+        "unverified": "Không tìm được nguồn độc lập, giữ theo tài liệu ôn tập (câu 32)"
+      }
+    }
   },
   "questions": [
     {
-      "id": 1, "page": 1,
+      "id": 1,
+      "page": 1,
       "question": "Chọn câu trả lời đúng: Theo Hồ Chí Minh, “giặc nội xâm” bao gồm những loại nào?",
       "options": {
         "A": "Tham ô, lãng phí, quan liêu.",
@@ -28,10 +38,19 @@
         "C": "Tham ô, quan liêu, chủ nghĩa cá nhân.",
         "D": "Tất cả đều đúng."
       },
-      "answer": "A", "answerSource": "notes"
+      "answer": "A",
+      "answerSource": "notes",
+      "explanation": "Hồ Chí Minh gọi tham ô, lãng phí, quan liêu là “giặc nội xâm”. B lẫn “ngoại xâm” (giặc bên ngoài); C thay “lãng phí” bằng chủ nghĩa cá nhân, vốn là gốc sinh ra các bệnh đó chứ không nằm trong bộ ba; D sai vì A đã đúng.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 3–4; LN tr.18; GT2021 (chủ nghĩa cá nhân là “kẻ địch bên trong”)"
+      },
+      "chapter": 3,
+      "type": "concept"
     },
     {
-      "id": 2, "page": 1,
+      "id": 2,
+      "page": 1,
       "question": "Theo Hồ Chí Minh, người cách mạng mà “không có đạo đức cách mạng thì dù có tài giỏi đến mấy cũng…”?",
       "options": {
         "A": "Vô dụng.",
@@ -39,10 +58,19 @@
         "C": "Không sử dụng được.",
         "D": "không trọng dụng."
       },
-      "answer": "B", "answerSource": "notes"
+      "answer": "B",
+      "answerSource": "notes",
+      "explanation": "Trích bài Đạo đức cách mạng: “không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân”. “Vô dụng” thuộc câu khác (“có tài mà không có đức là người vô dụng”) nên dễ nhầm.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 6 câu 1; GT2021 Ch.6"
+      },
+      "chapter": 6,
+      "type": "quote"
     },
     {
-      "id": 3, "page": 1,
+      "id": 3,
+      "page": 1,
       "question": "Nguồn gốc tư tưởng lý luận của tư tưởng Hồ Chí Minh là:",
       "options": {
         "A": "Giá trị văn hóa dân tộc; tinh hoa văn hóa phương Tây; chủ nghĩa Mác-Lênin.",
@@ -50,10 +78,19 @@
         "C": "Chủ nghĩa yêu nước Việt Nam; tinh hoa văn hóa phương Đông; chủ nghĩa Mác-Lênin.",
         "D": "Giá trị văn hóa dân tộc; tinh hoa văn hóa nhân loại; chủ nghĩa Mác-Lênin."
       },
-      "answer": "D", "answerSource": "notes"
+      "answer": "D",
+      "answerSource": "notes",
+      "explanation": "Ba nguồn gốc lý luận: giá trị truyền thống tốt đẹp của dân tộc, tinh hoa văn hóa nhân loại (Đông – Tây) và chủ nghĩa Mác – Lênin. A chỉ có “phương Tây”, C chỉ có “phương Đông”; B dùng “chủ nghĩa yêu nước”, vốn chỉ là một nội dung của truyền thống dân tộc.",
+      "verification": {
+        "status": "verified",
+        "basis": "GT2021 Ch.1–2; LN tr.1–3"
+      },
+      "chapter": 2,
+      "type": "concept"
     },
     {
-      "id": 4, "page": 1,
+      "id": 4,
+      "page": 1,
       "question": "Nội dung cốt lõi trong nghiên cứu hệ thống các quan điểm lý luận về cách mạng Việt Nam của môn học tư tưởng Hồ Chí Minh là:",
       "options": {
         "A": "Tư tưởng về con đường cách mạng vô sản để giải phóng dân tộc.",
@@ -61,10 +98,19 @@
         "C": "Tư tưởng về chủ nghĩa xã hội.",
         "D": "Tư tưởng về độc lập dân tộc gắn liền với chủ nghĩa xã hội."
       },
-      "answer": "D", "answerSource": "notes"
+      "answer": "D",
+      "answerSource": "notes",
+      "explanation": "Nội dung cốt lõi của tư tưởng Hồ Chí Minh là độc lập dân tộc gắn liền với chủ nghĩa xã hội. A, B, C chỉ là từng bộ phận (con đường vô sản, vai trò lãnh đạo của Đảng, chủ nghĩa xã hội).",
+      "verification": {
+        "status": "verified",
+        "basis": "GT2021 Ch.1; LN tr.1; QA Chương 3"
+      },
+      "chapter": 1,
+      "type": "concept"
     },
     {
-      "id": 5, "page": 1,
+      "id": 5,
+      "page": 1,
       "question": "Về Cao Bằng, Nguyễn Ái Quốc đã dung bí danh gì để hoạt động?",
       "options": {
         "A": "Lý Thụy.",
@@ -72,10 +118,19 @@
         "C": "Chín Thầu.",
         "D": "Ông Ké."
       },
-      "answer": "D", "answerSource": "notes"
+      "answer": "D",
+      "answerSource": "notes",
+      "explanation": "Về Cao Bằng (Pác Bó, từ 28/1/1941) Người được đồng bào gọi là “Ông Ké” (còn gọi “Già Thu”). Lý Thụy, Tống Văn Sơ là tên dùng ở Trung Quốc; Chín Thầu là tên dùng ở Thái Lan.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 2 câu 35–36; WEB https://znews.vn/85-nam-truoc-bac-ho-tro-ve-to-quoc-sau-30-nam-bon-ba-post1623143.html"
+      },
+      "chapter": 2,
+      "type": "concept"
     },
     {
-      "id": 6, "page": 1,
+      "id": 6,
+      "page": 1,
       "question": "Hồ Chí Minh đã nêu mấy phẩm chất đạo đức của người Việt Nam?",
       "options": {
         "A": "7 phẩm chất.",
@@ -83,10 +138,19 @@
         "C": "5 phẩm chất",
         "D": "4 phẩm chất."
       },
-      "answer": "D", "answerSource": "notes"
+      "answer": "D",
+      "answerSource": "notes",
+      "explanation": "Có 4 phẩm chất: trung với nước hiếu với dân; cần, kiệm, liêm, chính, chí công vô tư; thương yêu con người, sống có tình có nghĩa; tinh thần quốc tế trong sáng. Đừng nhầm với 3 nguyên tắc xây dựng đạo đức hay 5 nguyên tắc sinh hoạt Đảng.",
+      "verification": {
+        "status": "verified",
+        "basis": "GT2021 Ch.6 mục 2 (a–d); QA Chương 6 & Ôn tập"
+      },
+      "chapter": 6,
+      "type": "number"
     },
     {
-      "id": 7, "page": 1,
+      "id": 7,
+      "page": 1,
       "question": "Địa danh nào sau đây là quê hương của chủ tịch Hồ Chí Minh?",
       "options": {
         "A": "Làng Sen - Kim Liên – Nam Đàn – Nghệ An.",
@@ -94,10 +158,19 @@
         "C": "Làng Sen - Kim Liên – Nam Đàn – Nghệ Tĩnh.",
         "D": "Làng Sen - Thanh Chương – Hà Tĩnh."
       },
-      "answer": "A", "answerSource": "notes"
+      "answer": "A",
+      "answerSource": "notes",
+      "explanation": "Quê nội của Người là làng Sen, xã Kim Liên, huyện Nam Đàn, tỉnh Nghệ An. B sai huyện (Thanh Chương), C dùng tên tỉnh “Nghệ Tĩnh” (gọi từ 1976), D sai cả huyện lẫn tỉnh.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 2 câu 6; GT2021 Ch.2"
+      },
+      "chapter": 2,
+      "type": "concept"
     },
     {
-      "id": 8, "page": 1,
+      "id": 8,
+      "page": 1,
       "question": "Theo Hồ Chí Minh, “Cái đức sẽ sinh ra cái …”?",
       "options": {
         "A": "Tài.",
@@ -105,10 +178,19 @@
         "C": "Liêm.",
         "D": "Chính."
       },
-      "answer": "B", "answerSource": "notes"
+      "answer": "B",
+      "answerSource": "notes",
+      "explanation": "Theo câu hỏi ôn tập: “Cái đức sẽ sinh ra cái trí”. Giáo trình đạo đức diễn giải ý trong Đường Kách mệnh (tư cách người cách mệnh): phải có cái đức để đi đến cái trí. Tài, Liêm, Chính là các khái niệm khác nên không điền được vào vế này.",
+      "verification": {
+        "status": "partial",
+        "basis": "QA Chương 6 câu 3; WEB https://hochiminh.vn/book/tac-pham-ve-ho-chi-minh/tac-pham-trong-nuoc/phan-i-tutuong-ho-chi-minh-ve-dao-duc-334 (cách diễn giải của tác giả giáo trình, không phải trích nguyên văn Hồ Chí Minh)"
+      },
+      "chapter": 6,
+      "type": "quote"
     },
     {
-      "id": 9, "page": 1,
+      "id": 9,
+      "page": 1,
       "question": "Thân mẫu của Hồ Chí Minh là bà Hoàng Thị Loan, bà mất lúc bao nhiêu tuổi? ở đâu?",
       "options": {
         "A": "33 tuổi, ở Huế",
@@ -116,10 +198,19 @@
         "C": "33 tuổi, ở Nghệ An",
         "D": "35 tuổi, ở Cao Lãnh"
       },
-      "answer": "A", "answerSource": "notes"
+      "answer": "A",
+      "answerSource": "notes",
+      "explanation": "Bà Hoàng Thị Loan mất ở Huế khi 33 tuổi (tuổi ta). B sai tuổi; C sai nơi mất (bà mất ở Huế); D lẫn với nơi mất của cụ Nguyễn Sinh Sắc (Cao Lãnh, Đồng Tháp).",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 2 câu 2–3; WEB en.wikipedia (Hoàng Thị Loan, 1868–1901)"
+      },
+      "chapter": 2,
+      "type": "number"
     },
     {
-      "id": 10, "page": 2,
+      "id": 10,
+      "page": 2,
       "question": "Tại Đại hội Đảng toàn quốc lần thứ mấy Hồ Chí Minh khẳng định: “Lấy liên minh công, nông và lao động trí óc làm nền tảng”?",
       "options": {
         "A": "Đại hội Đảng toàn quốc lần thứ I.",
@@ -127,10 +218,19 @@
         "C": "Đại hội Đảng toàn quốc lần thứ III.",
         "D": "Tất cả đều sai."
       },
-      "answer": "B", "answerSource": "notes"
+      "answer": "B",
+      "answerSource": "notes",
+      "explanation": "Từ Đại hội II (2/1951), nền tảng của mặt trận/khối đại đoàn kết được nêu là liên minh công – nông và lao động trí óc; trước đó chỉ là liên minh công – nông. Đại hội I và III không phải mốc này. Chưa đối chiếu được nguyên văn Văn kiện Đảng, đáp án dựa trên tài liệu ôn tập và nguồn thứ cấp.",
+      "verification": {
+        "status": "partial",
+        "basis": "QA Chương 5 câu 5–6; LN tr.23–25; GT2021 (Báo cáo chính trị tại Đại hội II, 1951)"
+      },
+      "chapter": 5,
+      "type": "concept"
     },
     {
-      "id": 11, "page": 2,
+      "id": 11,
+      "page": 2,
       "question": "Xã hội Việt Nam cuối thế kỷ XIX - đầu thế kỷ XX có hai mâu thuẫn cơ bản nào?",
       "options": {
         "A": "Mâu thuẫn giữa nông dân với địa chủ và giữa công nhân với tư sản.",
@@ -138,10 +238,19 @@
         "C": "Mâu thuẫn giữa công nhân với tư sản và giữa dân tộc với thực dân Pháp.",
         "D": "Mâu thuẫn giữa công nhân với tư sản và giữa tư sản với địa chủ."
       },
-      "answer": "B", "answerSource": "notes"
+      "answer": "B",
+      "answerSource": "notes",
+      "explanation": "Hai mâu thuẫn cơ bản: nông dân với địa chủ phong kiến, và toàn thể dân tộc Việt Nam với thực dân Pháp xâm lược (mâu thuẫn chủ yếu nhất). Các phương án còn lại đưa vào mâu thuẫn công nhân – tư sản hoặc tư sản – địa chủ, không phải hai mâu thuẫn cơ bản.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 2 câu 8; LN tr.2"
+      },
+      "chapter": 2,
+      "type": "concept"
     },
     {
-      "id": 12, "page": 2,
+      "id": 12,
+      "page": 2,
       "question": "Nguyễn Sinh Cung đổi tên là Nguyễn Tất Thành năm nào?",
       "options": {
         "A": "Năm 1901.",
@@ -149,10 +258,19 @@
         "C": "Năm 1908.",
         "D": "Năm 1911."
       },
-      "answer": "A", "answerSource": "notes"
+      "answer": "A",
+      "answerSource": "notes",
+      "explanation": "Năm 1901, khi cụ Nguyễn Sinh Sắc đỗ Phó bảng, Nguyễn Sinh Cung đổi tên thành Nguyễn Tất Thành. 1905 và 1908 không gắn với sự kiện này; 1911 là năm Người ra đi tìm đường cứu nước.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 2 câu 4–5; WEB (cụ Sắc đỗ Phó bảng 1901)"
+      },
+      "chapter": 2,
+      "type": "timeline"
     },
     {
-      "id": 13, "page": 2,
+      "id": 13,
+      "page": 2,
       "question": "Nguyễn Tất Thành lấy tên là Nguyễn Ái Quốc khi nào?",
       "options": {
         "A": "Khi lên tàu từ bến Nhà Rồng năm 1911.",
@@ -160,10 +278,19 @@
         "C": "Khi tham gia sáng lập Đảng Cộng sản Pháp năm 1920.",
         "D": "Khi dự Đại hội lần thứ V Quốc tế Cộng sản ở Liên Xô năm 1924."
       },
-      "answer": "B", "answerSource": "notes"
+      "answer": "B",
+      "answerSource": "notes",
+      "explanation": "Năm 1919, thay mặt những người Việt Nam yêu nước ở Pháp gửi Yêu sách của nhân dân An Nam tới Hội nghị Véc-xây, Người lấy tên Nguyễn Ái Quốc. 1911 là năm ra đi; sáng lập Đảng Cộng sản Pháp (12/1920) và dự Đại hội V Quốc tế Cộng sản (1924) đều sau thời điểm đặt tên.",
+      "verification": {
+        "status": "verified",
+        "basis": "GT2021 Ch.2; QA Chương 2 câu 33"
+      },
+      "chapter": 2,
+      "type": "timeline"
     },
     {
-      "id": 14, "page": 2,
+      "id": 14,
+      "page": 2,
       "question": "Nguyễn Ái Quốc lấy tên Hồ Chí Minh khi nào?",
       "options": {
         "A": "Khi trở về nước năm 1941.",
@@ -171,10 +298,19 @@
         "C": "Khi viết Tuyên ngôn độc lập năm 1945.",
         "D": "Khi viết Di chúc năm 1965."
       },
-      "answer": "B", "answerSource": "notes"
+      "answer": "B",
+      "answerSource": "notes",
+      "explanation": "Tháng 8/1942 Người sang Trung Quốc dùng tên Hồ Chí Minh và bị chính quyền Tưởng Giới Thạch bắt giam ở Quảng Tây. 1941 là năm về nước; 1945 viết Tuyên ngôn độc lập và 1965 viết Di chúc đều sau khi đã có tên này.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 1 câu 8; WEB (Hồ Chí Minh biên niên tiểu sử; nguồn Việt Nam ghi 8/1942)"
+      },
+      "chapter": 1,
+      "type": "timeline"
     },
     {
-      "id": 15, "page": 2,
+      "id": 15,
+      "page": 2,
       "question": "Hồ Chí Minh đã nêu mấy nguyên tắc xây dựng đạo đức?",
       "options": {
         "A": "2 nguyên tắc.",
@@ -182,10 +318,19 @@
         "C": "4 nguyên tắc.",
         "D": "5 nguyên tắc."
       },
-      "answer": "B", "answerSource": "notes"
+      "answer": "B",
+      "answerSource": "notes",
+      "explanation": "Ba nguyên tắc xây dựng đạo đức: nói đi đôi với làm (nêu gương); xây đi đôi với chống; tu dưỡng đạo đức suốt đời. Đừng nhầm với 4 phẩm chất đạo đức hay 4 nguyên tắc của Mặt trận.",
+      "verification": {
+        "status": "verified",
+        "basis": "GT2021 Ch.6 mục 3 (a–c); QA Chương 6 & Ôn tập; LN tr.26"
+      },
+      "chapter": 6,
+      "type": "number"
     },
     {
-      "id": 16, "page": 2,
+      "id": 16,
+      "page": 2,
       "question": "Chọn câu trả lời đúng nhất, thay mặt những người Việt Nam yêu nước tại Pháp, Nguyễn Ái Quốc gửi đến Hội nghị Vecxay bản yêu sách của nhân dân An Nam, nội dung cốt lõi là?",
       "options": {
         "A": "Đòi quyền tự do dân chủ và bình đẳng về pháp lý.",
@@ -193,10 +338,19 @@
         "C": "Đòi quyền tự do dân chủ và bình đẳng dân tộc.",
         "D": "Đòi quyền tự do báo chí và bình đẳng về pháp lý."
       },
-      "answer": "A", "answerSource": "notes"
+      "answer": "A",
+      "answerSource": "notes",
+      "explanation": "Yêu sách 8 điểm (1919) có hai nội dung chính: đòi quyền bình đẳng về pháp lý và các quyền tự do, dân chủ. B và D đổi “dân chủ” thành tự do ngôn luận/báo chí; C đổi “pháp lý” thành “dân tộc”.",
+      "verification": {
+        "status": "verified",
+        "basis": "GT2021 Ch.2 (hai nội dung chính của Yêu sách); QA Chương 2 câu 34"
+      },
+      "chapter": 2,
+      "type": "concept"
     },
     {
-      "id": 17, "page": 2,
+      "id": 17,
+      "page": 2,
       "question": "Nguyễn Ái Quốc đọc “Sơ thảo lần thứ nhất những Luận cương về vấn đề dân tộc và vấn vấn đề thuộc địa” của V.I.Lênin, tìm thấy con đường giải phóng cho dân tộc Việt Nam vào tháng, năm nào?",
       "options": {
         "A": "Tháng 6/1920.",
@@ -204,10 +358,19 @@
         "C": "Tháng 9/1920.",
         "D": "Tháng 12/1920."
       },
-      "answer": "B", "answerSource": "notes"
+      "answer": "B",
+      "answerSource": "notes",
+      "explanation": "Tháng 7/1920 Người đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và thuộc địa của Lênin và tìm thấy con đường giải phóng dân tộc. Tháng 12/1920 (Đại hội Tua, bỏ phiếu tán thành Quốc tế Cộng sản) là mốc kế tiếp, dễ nhầm.",
+      "verification": {
+        "status": "verified",
+        "basis": "GT2021 Ch.2; QA Chương 2 câu 38–39"
+      },
+      "chapter": 2,
+      "type": "timeline"
     },
     {
-      "id": 18, "page": 2,
+      "id": 18,
+      "page": 2,
       "question": "Theo Hồ Chí Minh, ưu điểm lớn nhất của chủ nghĩa Mác-Lênin là:",
       "options": {
         "A": "Bản chất cách mạng.",
@@ -215,10 +378,19 @@
         "C": "Chủ nghĩa nhân đạo triệt để.",
         "D": "Phương pháp làm việc biện chứng."
       },
-      "answer": "D", "answerSource": "notes"
+      "answer": "D",
+      "answerSource": "notes",
+      "explanation": "Theo Hồ Chí Minh, ưu điểm lớn nhất của chủ nghĩa Mác – Lênin là phương pháp làm việc biện chứng. Bản chất cách mạng, bản chất khoa học… là đặc tính khác của học thuyết, không phải “ưu điểm lớn nhất” theo lời Người.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 2 câu 16; LN tr.3"
+      },
+      "chapter": 2,
+      "type": "concept"
     },
     {
-      "id": 19, "page": 2,
+      "id": 19,
+      "page": 2,
       "question": "Theo Hồ Chí Minh, ưu điểm lớn nhất của Học thuyết Khổng Tử là:",
       "options": {
         "A": "Tinh thần hiếu học.",
@@ -226,10 +398,19 @@
         "C": "Sự tu dưỡng đạo đức cá nhân.",
         "D": "Quản lý xã hội bằng đạo đức."
       },
-      "answer": "C", "answerSource": "notes"
+      "answer": "C",
+      "answerSource": "notes",
+      "explanation": "Ưu điểm lớn nhất của học thuyết Khổng Tử (Nho giáo) theo Hồ Chí Minh là sự tu dưỡng đạo đức cá nhân. Nhân nghĩa và hiếu học đúng là giá trị Nho giáo nhưng không phải “ưu điểm lớn nhất” được Người nêu.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 2 câu 13; LN tr.2"
+      },
+      "chapter": 2,
+      "type": "concept"
     },
     {
-      "id": 20, "page": 2,
+      "id": 20,
+      "page": 2,
       "question": "Hồ Chí Minh đã đề ra mấy nguyên tắc xây dựng chủ nghĩa xã hội trong thời kỳ quá độ?",
       "options": {
         "A": "Hồ Chí Minh đã đề ra 03 nguyên tắc",
@@ -237,10 +418,19 @@
         "C": "Hồ Chí Minh đã đề ra 05 nguyên tắc",
         "D": "Hồ Chí Minh đã đề ra 06 nguyên tắc"
       },
-      "answer": "B", "answerSource": "notes"
+      "answer": "B",
+      "answerSource": "notes",
+      "explanation": "Giáo trình 2021 nêu 4 nguyên tắc xây dựng CNXH trong thời kỳ quá độ: trên nền tảng chủ nghĩa Mác – Lênin; giữ vững độc lập dân tộc; đoàn kết, học tập kinh nghiệm các nước anh em; xây phải đi đôi với chống. Tài liệu giảng viên cũng là 4, nên hai nguồn thống nhất.",
+      "verification": {
+        "status": "verified",
+        "basis": "GT2021 Ch.3 mục II.3.b; QA Chương 3 câu 44 & Ôn tập"
+      },
+      "chapter": 3,
+      "type": "number"
     },
     {
-      "id": 21, "page": 2,
+      "id": 21,
+      "page": 2,
       "pageNote": "Câu hỏi và phương án A nằm cuối trang 2; phương án B, C, D nằm đầu trang 3.",
       "question": "Nguyên tắc nào sau đây được gọi là nguyên tắc tổ chức?",
       "options": {
@@ -249,10 +439,19 @@
         "C": "Tự phê bình và phê bình.",
         "D": "Kỷ luật nghiêm minh và tự giác."
       },
-      "answer": "A", "answerSource": "notes"
+      "answer": "A",
+      "answerSource": "notes",
+      "explanation": "Tập trung dân chủ là nguyên tắc tổ chức (cơ bản nhất). Tập thể lãnh đạo – cá nhân phụ trách là nguyên tắc lãnh đạo; tự phê bình và phê bình là nguyên tắc sinh hoạt; kỷ luật nghiêm minh và đoàn kết thống nhất là các nguyên tắc khác của Đảng.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 4 câu 2–4; LN tr.21; GT2021 Ch.4"
+      },
+      "chapter": 4,
+      "type": "concept"
     },
     {
-      "id": 22, "page": 3,
+      "id": 22,
+      "page": 3,
       "question": "Hồ Chí Minh đã nêu mấy đặc trưng cơ bản của chủ nghĩa xã hội ?",
       "options": {
         "A": "Nêu 3 trưng.",
@@ -260,10 +459,19 @@
         "C": "Nêu 5 trưng.",
         "D": "Nêu 6 trưng."
       },
-      "answer": "C", "answerSource": "notes"
+      "answer": "B",
+      "answerSource": "notes",
+      "explanation": "Theo Giáo trình 2021 (Ch.3), Hồ Chí Minh nêu 4 đặc trưng cơ bản của CNXH: chính trị; kinh tế; văn hóa, đạo đức và quan hệ xã hội; chủ thể xây dựng, nên đáp án là B. LƯU Ý: tài liệu thầy Phạm Văn Búa ghi 5 đặc trưng (chính trị, văn hóa, kinh tế, xã hội, con người), tức phương án C; Cương lĩnh 1991 (câu 37) mới bổ sung quan hệ quốc tế thành 6.",
+      "verification": {
+        "status": "textbook-key",
+        "basis": "GT2021 Ch.3 mục II.1.c (4 đặc trưng); khác QA Chương 3 câu 21 & Ôn tập (5)"
+      },
+      "chapter": 3,
+      "type": "number"
     },
     {
-      "id": 23, "page": 3,
+      "id": 23,
+      "page": 3,
       "question": "Nguyên tắc nào sau đây được gọi là nguyên tắc lãnh đạo?",
       "options": {
         "A": "Tập trung dân chủ.",
@@ -271,10 +479,19 @@
         "C": "Tự phê bình và phê bình.",
         "D": "Kỷ luật nghiêm minh và tự giác."
       },
-      "answer": "B", "answerSource": "notes"
+      "answer": "B",
+      "answerSource": "notes",
+      "explanation": "Tập thể lãnh đạo, cá nhân phụ trách là nguyên tắc lãnh đạo (Hồ Chí Minh coi tập thể lãnh đạo là dân chủ, cá nhân phụ trách là tập trung). Tập trung dân chủ là nguyên tắc tổ chức; tự phê bình và phê bình là nguyên tắc sinh hoạt.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 4 câu 3; GT2021 Ch.4"
+      },
+      "chapter": 4,
+      "type": "concept"
     },
     {
-      "id": 24, "page": 3,
+      "id": 24,
+      "page": 3,
       "question": "Tác phẩm “Bản án chế độ thực dân Pháp” xuất bản lần đầu tiên vào năm nào? Bằng tiếng gì?",
       "options": {
         "A": "Năm 1924 - Tiếng Nga.",
@@ -282,10 +499,19 @@
         "C": "Năm 1926 – Tiếng Anh.",
         "D": "Năm 1927 – Tiếng Hán."
       },
-      "answer": "B", "answerSource": "notes"
+      "answer": "B",
+      "answerSource": "notes",
+      "explanation": "Bản án chế độ thực dân Pháp viết bằng tiếng Pháp và xuất bản năm 1925. Đường Kách mệnh mới là tác phẩm năm 1927; các phương án tiếng Nga, Anh, Hán đều sai.",
+      "verification": {
+        "status": "verified",
+        "basis": "GT2021 Ch.1–2 (ghi “năm 1925”); QA Chương 2 câu 42"
+      },
+      "chapter": 2,
+      "type": "timeline"
     },
     {
-      "id": 25, "page": 3,
+      "id": 25,
+      "page": 3,
       "question": "Các bài giảng của Nguyễn Ái Quốc tại các lớp huấn luyện cán bộ được tập hợp và xuất bản thành tác phẩm nào?",
       "options": {
         "A": "Bản án chế độ thực dân Pháp.",
@@ -293,10 +519,19 @@
         "C": "Cương lĩnh thành lập Đảng.",
         "D": "Luận cương tháng 10 năm 1930."
       },
-      "answer": "B", "answerSource": "notes"
+      "answer": "B",
+      "answerSource": "notes",
+      "explanation": "Các bài giảng của Nguyễn Ái Quốc tại lớp huấn luyện cán bộ (Quảng Châu) được tập hợp thành Đường Kách mệnh (1927). Bản án chế độ thực dân Pháp, Cương lĩnh và Luận cương 10/1930 là các văn bản khác.",
+      "verification": {
+        "status": "verified",
+        "basis": "GT2021 Ch.2–4; QA Chương 1 câu 4–6; WEB (các bài giảng 1925–1927)"
+      },
+      "chapter": 1,
+      "type": "concept"
     },
     {
-      "id": 26, "page": 3,
+      "id": 26,
+      "page": 3,
       "question": "Vấn đề dân tộc trong tư tưởng Hồ Chí Minh là vấn đề:",
       "options": {
         "A": "Dân tộc thuộc địa",
@@ -304,10 +539,19 @@
         "C": "Dân tộc phương Đông.",
         "D": "Dân tộc tư sản."
       },
-      "answer": "A", "answerSource": "notes"
+      "answer": "A",
+      "answerSource": "notes",
+      "explanation": "Thực chất vấn đề dân tộc trong tư tưởng Hồ Chí Minh là vấn đề dân tộc thuộc địa: nhân dân các nước thuộc địa đứng lên giành độc lập. “Dân tộc nói chung/phương Đông/tư sản” đều không phải cách Người xác định.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 3 câu 2; LN tr.8"
+      },
+      "chapter": 3,
+      "type": "concept"
     },
     {
-      "id": 27, "page": 3,
+      "id": 27,
+      "page": 3,
       "question": "Theo tư tưởng Hồ Chí Minh cách mạng giải phóng dân tộc muốn giành được thắng lợi phải theo con đường nào?",
       "options": {
         "A": "Con đường theo lập trường phong kiến.",
@@ -315,10 +559,19 @@
         "C": "Con đường cách mạng vô sản.",
         "D": "Con đường quan chủ lập hiến."
       },
-      "answer": "C", "answerSource": "notes"
+      "answer": "C",
+      "answerSource": "notes",
+      "explanation": "Cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường cách mạng vô sản. Người nhận định cách mạng tư sản là cách mạng không đến nơi, nên loại các lập trường phong kiến, tư sản và quân chủ lập hiến.",
+      "verification": {
+        "status": "verified",
+        "basis": "GT2021 Ch.3; LN tr.10–11; QA Chương 3 câu 15"
+      },
+      "chapter": 3,
+      "type": "concept"
     },
     {
-      "id": 28, "page": 3,
+      "id": 28,
+      "page": 3,
       "question": "Từ năm 1920 đến năm 1945, Hồ Chí Minh bị bắt vào tù mấy lần?",
       "options": {
         "A": "2 lần.",
@@ -326,10 +579,19 @@
         "C": "4 lần.",
         "D": "1 lần."
       },
-      "answer": "A", "answerSource": "notes"
+      "answer": "A",
+      "answerSource": "notes",
+      "explanation": "Từ 1920 đến 1945 Người bị bắt 2 lần: tháng 6/1931 ở Hồng Kông (giam đến đầu 1933) và tháng 8/1942 ở Quảng Tây (giam đến 9/1943). Các phương án 1, 3, 4 lần không khớp tài liệu.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 1 câu 7; GT2021 Ch.2; WEB https://apjjf.org/?p=8548 (vụ bắt giữ ở Hồng Kông 6/6/1931)"
+      },
+      "chapter": 1,
+      "type": "number"
     },
     {
-      "id": 29, "page": 3,
+      "id": 29,
+      "page": 3,
       "question": "Câu nói “Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thật đã trở thành một nước tự do độc lập” của Hồ Chí Minh được nói trong tác phẩm nào?",
       "options": {
         "A": "Đường cách mệnh.",
@@ -337,10 +599,19 @@
         "C": "Lời kêu gọi toàn quốc kháng chiến 1946.",
         "D": "Sửa đổi lối làm việc 1947."
       },
-      "answer": "B", "answerSource": "notes"
+      "answer": "B",
+      "answerSource": "notes",
+      "explanation": "Câu “Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thật đã trở thành một nước tự do độc lập” nằm trong Tuyên ngôn độc lập (2/9/1945). Đường Kách mệnh (1927), Lời kêu gọi toàn quốc kháng chiến (1946) và Sửa đổi lối làm việc (1947) có nội dung khác.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 1 & 3; GT2021 Ch.3"
+      },
+      "chapter": 1,
+      "type": "quote"
     },
     {
-      "id": 30, "page": 3,
+      "id": 30,
+      "page": 3,
       "question": "Hồ Chí Minh bắt đầu viết Di chúc vào thời gian nào?",
       "options": {
         "A": "Năm 1954.",
@@ -348,10 +619,19 @@
         "C": "Năm 1965.",
         "D": "Năm 1969."
       },
-      "answer": "C", "answerSource": "notes"
+      "answer": "C",
+      "answerSource": "notes",
+      "explanation": "Hồ Chí Minh bắt đầu viết Di chúc ngày 10/5/1965 và bổ sung, sửa vào các năm 1966–1969. 1969 là năm Người mất, 1954 và 1960 không phải thời điểm khởi thảo.",
+      "verification": {
+        "status": "verified",
+        "basis": "WEB https://baolamdong.vn/ngay-10-5-1965-chu-tich-ho-chi-minh-bat-dau-viet-ban-di-chuc-lich-su-441061.html; GT2021 (Thư gửi thanh niên 1965)"
+      },
+      "chapter": 1,
+      "type": "timeline"
     },
     {
-      "id": 31, "page": 3,
+      "id": 31,
+      "page": 3,
       "question": "Hồ Chí Minh, lần đầu tiên đặt chân lên đất Pháp tại bến cảng nào?",
       "options": {
         "A": "Mác – Xây.",
@@ -359,10 +639,19 @@
         "C": "Đoong kéc.",
         "D": "Bốc - đô."
       },
-      "answer": "A", "answerSource": "notes"
+      "answer": "A",
+      "answerSource": "notes",
+      "explanation": "Tháng 7/1911 Nguyễn Tất Thành đặt chân lên đất Pháp lần đầu ở cảng Mác-Xây (Marseille). La Havre, Đoong-kéc, Bốc-đô là các cảng khác của Pháp.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 2 câu 32; WEB (nhandan.vn: tàu cập cảng Marseille 6/7/1911)"
+      },
+      "chapter": 2,
+      "type": "concept"
     },
     {
-      "id": 32, "page": 3,
+      "id": 32,
+      "page": 3,
       "pageNote": "Câu hỏi và phương án A, B nằm cuối trang 3; phương án C, D nằm đầu trang 4.",
       "question": "Để xây dựng đội ngũ cán bộ, công chức đủ đức và tài, Hồ Chí Minh đã yêu cầu phải qua kỳ thi gồm những môn nào?",
       "options": {
@@ -371,10 +660,19 @@
         "C": "Lịch sử, địa lý, chính trị, Pháp luật, kinh tế, Nga văn.",
         "D": "Lịch sử, địa lý, chính trị, Pháp luật, văn học, ngoại ngữ (tự chọn)."
       },
-      "answer": "A", "answerSource": "notes"
+      "answer": "A",
+      "answerSource": "notes",
+      "explanation": "Theo tài liệu ôn tập, kỳ thi tuyển cán bộ, công chức gồm 6 môn: lịch sử, địa lý, chính trị, pháp luật, kinh tế, ngoại ngữ. Phương án A là phương án có “ngoại ngữ” chung; B, C, D đổi một môn (Anh văn, Nga văn, văn học tự chọn). Chưa tìm được văn bản gốc của Hồ Chí Minh để đối chiếu, đây là câu kém chắc nhất.",
+      "verification": {
+        "status": "unverified",
+        "basis": "QA Chương 4 câu 8 (6 môn); không tìm thấy nguồn độc lập về danh sách môn thi"
+      },
+      "chapter": 4,
+      "type": "concept"
     },
     {
-      "id": 33, "page": 4,
+      "id": 33,
+      "page": 4,
       "question": "Theo Hồ Chí Minh chuẩn mực (phẩm chất) đạo đức cách mạng nào được xem là bao trùm, chi phối các chuẩn mực đạo đức khác?",
       "options": {
         "A": "Trung với nước, hiếu với dân",
@@ -382,10 +680,19 @@
         "C": "Cần, kiệm, liêm, chính, chí công vô tư",
         "D": "Có tinh thần quốc tế trong sáng"
       },
-      "answer": "A", "answerSource": "circled"
+      "answer": "A",
+      "answerSource": "circled",
+      "explanation": "Trung với nước, hiếu với dân là phẩm chất đạo đức bao trùm, quan trọng nhất, chi phối các phẩm chất khác. Ba phương án còn lại là các phẩm chất khác trong bộ 4 phẩm chất.",
+      "verification": {
+        "status": "verified",
+        "basis": "GT2021 Ch.6 mục 2.a; QA Chương 6 câu 6"
+      },
+      "chapter": 6,
+      "type": "concept"
     },
     {
-      "id": 34, "page": 4,
+      "id": 34,
+      "page": 4,
       "question": "Theo Hồ Chí Minh chuẩn mực (phẩm chất) đạo đức cách mạng nào gắn liền với hoạt động hằng ngày của chúng ta?",
       "options": {
         "A": "Trung với nước, hiếu với dân",
@@ -393,10 +700,19 @@
         "C": "Cần, kiệm, liêm, chính, chí công vô tư",
         "D": "Có tinh thần quốc tế trong sáng"
       },
-      "answer": "C", "answerSource": "circled"
+      "answer": "C",
+      "answerSource": "circled",
+      "explanation": "Cần, kiệm, liêm, chính, chí công vô tư là phẩm chất gắn liền với hoạt động hằng ngày của mỗi người, nhất là cán bộ, đảng viên. Trung hiếu là phẩm chất bao trùm; thương yêu con người và tinh thần quốc tế là hai phẩm chất còn lại.",
+      "verification": {
+        "status": "verified",
+        "basis": "GT2021 Ch.6 mục 2.b; QA Chương 6 câu 7"
+      },
+      "chapter": 6,
+      "type": "concept"
     },
     {
-      "id": 35, "page": 4,
+      "id": 35,
+      "page": 4,
       "question": "Theo tư tưởng Hồ Chí Minh, Đoàn kết dân tộc là vấn đề có ý nghĩa:",
       "options": {
         "A": "Quan trọng.",
@@ -404,10 +720,19 @@
         "C": "Chiến lược.",
         "D": "To lớn."
       },
-      "answer": "C", "answerSource": "notes"
+      "answer": "C",
+      "answerSource": "notes",
+      "explanation": "Đại đoàn kết toàn dân tộc là vấn đề chiến lược, quyết định sự thành công của cách mạng. “Sách lược” sai vì đây là chiến lược cơ bản, nhất quán, lâu dài, không phải biện pháp nhất thời.",
+      "verification": {
+        "status": "verified",
+        "basis": "GT2021 Ch.3 mục III.3; LN tr.22–23; QA Chương 5 câu 1"
+      },
+      "chapter": 5,
+      "type": "quote"
     },
     {
-      "id": 36, "page": 4,
+      "id": 36,
+      "page": 4,
       "question": "Theo tư tưởng Hồ Chí Minh, yếu tố nào được xác định là mục tiêu, nhiệm vụ hàng đầu của Đảng, của dân tộc?",
       "options": {
         "A": "Đoàn kết dân tộc kết hợp với đoàn kết quốc tế",
@@ -415,10 +740,19 @@
         "C": "Đoàn kết quốc tế.",
         "D": "Đại đoàn kết dân tộc."
       },
-      "answer": "D", "answerSource": "notes"
+      "answer": "D",
+      "answerSource": "notes",
+      "explanation": "Đại đoàn kết dân tộc là mục tiêu, nhiệm vụ hàng đầu của cách mạng. “Giải phóng dân tộc” là nhiệm vụ quan trọng nhất (theo tài liệu ôn tập) nên dễ nhầm với “hàng đầu”.",
+      "verification": {
+        "status": "verified",
+        "basis": "LN tr.23; QA Chương 5 câu 2–3"
+      },
+      "chapter": 5,
+      "type": "concept"
     },
     {
-      "id": 37, "page": 4,
+      "id": 37,
+      "page": 4,
       "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH (1991) nêu mấy đặc trưng bản chất của CNXH ? Bổ sung đặc trưng thứ mấy ?",
       "options": {
         "A": "Nêu 5 trưng, bổ sung đặc trưng thứ 3.",
@@ -426,10 +760,19 @@
         "C": "Nêu 6 trưng, bổ sung đặc trưng thứ 5.",
         "D": "Nêu 6 trưng, bổ sung đặc trưng thứ 6."
       },
-      "answer": "D", "answerSource": "notes"
+      "answer": "D",
+      "answerSource": "notes",
+      "explanation": "Cương lĩnh 1991 nêu 6 đặc trưng; so với 5 đặc trưng của Hồ Chí Minh, đặc trưng bổ sung là thứ 6: quan hệ hữu nghị và hợp tác với nhân dân tất cả các nước. Số 5 và vị trí 3, 5 là bẫy.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 3 câu 28 & Ôn tập; WEB (Cương lĩnh 1991 có 6 đặc trưng)"
+      },
+      "chapter": 3,
+      "type": "number"
     },
     {
-      "id": 38, "page": 4,
+      "id": 38,
+      "page": 4,
       "question": "Hồ Chí Minh đã nêu mấy mục tiêu cụ thể của chủ nghĩa xã hội ?",
       "options": {
         "A": "Nêu 3 mục tiêu cụ thể.",
@@ -437,10 +780,19 @@
         "C": "Nêu 5 mục tiêu cụ thể.",
         "D": "Nêu 6 mục tiêu cụ thể."
       },
-      "answer": "C", "answerSource": "notes"
+      "answer": "B",
+      "answerSource": "notes",
+      "explanation": "Theo Giáo trình 2021 (Ch.3, II.2.a), Hồ Chí Minh nêu 4 mục tiêu cụ thể của CNXH: chính trị (xây dựng chế độ dân chủ), kinh tế, văn hóa, quan hệ xã hội, nên đáp án là B. LƯU Ý: tài liệu thầy Phạm Văn Búa ghi 5 mục tiêu, tức phương án C.",
+      "verification": {
+        "status": "textbook-key",
+        "basis": "GT2021 Ch.3 mục II.2.a (4 mục tiêu); khác QA Chương 3 câu 31 & Ôn tập (5)"
+      },
+      "chapter": 3,
+      "type": "number"
     },
     {
-      "id": 39, "page": 4,
+      "id": 39,
+      "page": 4,
       "question": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH (Bổ sung, phát triển 2011) nêu mấy đặc trưng bản chất của CNXH ? Bổ sung đặc trưng thứ mấy ?",
       "options": {
         "A": "Nêu 7 trưng, bổ sung đặc trưng 1 và 7",
@@ -448,12 +800,20 @@
         "C": "Nêu 8 trưng, bổ sung đặc trưng 1 và 7",
         "D": "Nêu 5 trưng, bổ sung đặc trưng 1 và 5"
       },
-      "answer": "C", "answerSource": "notes",
+      "answer": "C",
+      "answerSource": "notes",
       "markedInImage": "D",
-      "note": "XUNG ĐỘT: trên ảnh có khoanh tay phương án D, nhưng tài liệu ôn tập (qa_raw.md, mục Chương 3 câu 29 và Phần B) ghi 8 đặc trưng, bổ sung đặc trưng 1 và 7 = phương án C. Cần đối chiếu lại với đáp án chính thức của giảng viên."
+      "explanation": "Cương lĩnh bổ sung, phát triển 2011 nêu 8 đặc trưng; so với 6 đặc trưng của Cương lĩnh 1991 là bổ sung đặc trưng 1 (dân giàu, nước mạnh, dân chủ, công bằng, văn minh) và 7 (Nhà nước pháp quyền XHCN), còn quan hệ hữu nghị thành đặc trưng thứ 8. Đáp án C; ảnh đề giấy có khoanh D nhưng không khớp văn kiện nên không dùng làm căn cứ.",
+      "verification": {
+        "status": "verified",
+        "basis": "QA Chương 3 câu 29–30; WEB (Cương lĩnh 2011 gồm 8 đặc trưng, (7) nhà nước pháp quyền, (8) quan hệ hữu nghị)"
+      },
+      "chapter": 3,
+      "type": "number"
     },
     {
-      "id": 40, "page": 4,
+      "id": 40,
+      "page": 4,
       "question": "Khái niệm tư tưởng Hồ Chí Minh lần đầu tiên được Đảng ta trình bày tại Đại hội Đảng toàn quốc lần thứ mấy?",
       "options": {
         "A": "Đại hội Đảng toàn quốc lần thứ VI.",
@@ -461,7 +821,15 @@
         "C": "Đại hội Đảng toàn quốc lần thứ IX.",
         "D": "Đại hội Đảng toàn quốc lần thứ XI."
       },
-      "answer": "B", "answerSource": "circled"
+      "answer": "B",
+      "answerSource": "circled",
+      "explanation": "Đại hội VII (1991) là lần đầu Đảng nêu tư tưởng Hồ Chí Minh là kết quả vận dụng sáng tạo chủ nghĩa Mác – Lênin vào điều kiện cụ thể của nước ta và lấy nó làm nền tảng tư tưởng cùng chủ nghĩa Mác – Lênin. Đại hội IX (2001) nhận thức đầy đủ hơn, Đại hội XI (2011) nêu khái niệm hoàn chỉnh nên dễ nhầm. LƯU Ý: một số tài liệu coi Đại hội IX là lần đầu trình bày khái niệm đầy đủ; theo giảng viên đáp án là VII.",
+      "verification": {
+        "status": "partial",
+        "basis": "GT2021 Ch.1 (Đại hội VII, IX, XI); QA Chương 1 câu 1–3; LN tr.1"
+      },
+      "chapter": 1,
+      "type": "concept"
     }
   ]
 }

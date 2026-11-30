@@ -1,14 +1,12 @@
 import { useEffect } from 'react'
-import { Hash, Layers, Monitor, Moon, Sun, Timer, ArchiveX } from 'lucide-react'
-import QuizMode from './components/QuizMode.jsx'
+import { BookOpen, Monitor, Moon, Sun, Timer, ArchiveX } from 'lucide-react'
+import StudyMode from './components/StudyMode.jsx'
 import ExamMode from './components/ExamMode.jsx'
-import WrongBank from './components/WrongBank.jsx'
-import { getQuestion, isDrill } from './lib/questions.js'
+import HistoryTab from './components/HistoryTab.jsx'
 import { setTab, setTheme, useAppState } from './lib/store.js'
 
 const TABS = [
-  { id: 'quiz', label: 'Lật thẻ', icon: Layers },
-  { id: 'numbers', label: 'Số & Mốc', icon: Hash },
+  { id: 'study', label: 'Ôn tập', icon: BookOpen },
   { id: 'exam', label: 'Thi thử', icon: Timer },
   { id: 'wrong', label: 'Câu sai', icon: ArchiveX },
 ]
@@ -35,7 +33,7 @@ export default function App() {
   const state = useAppState()
   useApplyTheme(state.theme)
   const ThemeIcon = THEME_ICON[state.theme]
-  const wrongCount = Object.keys(state.wrong).filter((k) => getQuestion(k)).length
+  const attempts = state.exam.history.length
   const examRunning = !!state.exam.active && !state.exam.active.submittedAt
 
   return (
@@ -62,30 +60,16 @@ export default function App() {
       </header>
 
       <main className="flex-1 pb-28 pt-2">
-        {state.tab === 'quiz' && (
-          <QuizMode
-            modeKey="quiz"
-            title="Lật thẻ Trắc nghiệm"
-            intro="Chọn đáp án để biết ngay đúng/sai, kèm giải thích và mẹo nhớ. Dùng phím 1–4 để chọn, Enter hoặc Space để qua câu."
-          />
-        )}
-        {state.tab === 'numbers' && (
-          <QuizMode
-            modeKey="numbers"
-            predicate={isDrill}
-            title="Ôn tủ Con số & Mốc năm"
-            intro="Chỉ gồm các câu về số lượng và mốc thời gian: những chỗ dễ nhầm nhất khi đi thi."
-          />
-        )}
+        {state.tab === 'study' && <StudyMode />}
         {state.tab === 'exam' && <ExamMode />}
-        {state.tab === 'wrong' && <WrongBank />}
+        {state.tab === 'wrong' && <HistoryTab />}
       </main>
 
       <nav
         className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur dark:border-slate-700/70 dark:bg-slate-900/95"
         aria-label="Chế độ ôn tập"
       >
-        <ul className="mx-auto grid max-w-xl grid-cols-4">
+        <ul className="mx-auto grid max-w-xl grid-cols-3">
           {TABS.map(({ id, label, icon: Icon }) => {
             const active = state.tab === id
             return (
@@ -100,9 +84,9 @@ export default function App() {
                 >
                   <span className="relative">
                     <Icon size={22} />
-                    {id === 'wrong' && wrongCount > 0 && (
+                    {id === 'wrong' && attempts > 0 && (
                       <span className="absolute -right-3 -top-1.5 min-w-4 rounded-full bg-rose-500 px-1 text-center text-[10px] font-bold leading-4 text-white">
-                        {wrongCount > 99 ? '99+' : wrongCount}
+                        {attempts > 99 ? '99+' : attempts}
                       </span>
                     )}
                     {id === 'exam' && examRunning && <span className="absolute -right-1.5 -top-0.5 h-2.5 w-2.5 animate-pulse rounded-full bg-amber-400" />}

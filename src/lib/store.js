@@ -3,26 +3,22 @@ import { useSyncExternalStore } from 'react'
 /**
  * Toàn bộ trạng thái học tập nằm trong localStorage (không backend).
  * state = {
- *   version, theme: 'system'|'light'|'dark', tab,
- *   quiz / numbers / review: { chapter, shuffle, session }   // session = { order, idx, results }
- *   stats:  { [key]: { right, wrong } }
- *   wrong:  { [key]: { source, count, streak, lastWrongAt } }   // kho câu hay sai
- *   exam:   { active: session|null, history: [...] }
+ *   version, theme: 'system'|'light'|'dark', tab: 'study'|'exam'|'wrong',
+ *   study: { chapter, shuffle, includePast, drillOnly, session, running }   // tab Ôn tập
+ *          session = { order, idx, results } (chỉ để tiếp tục phiên đang dở, KHÔNG ghi vào lịch sử)
+ *   exam:  { active: bài thi đang làm / vừa nộp | null,
+ *            history: [lần thi: { at, kind, score, correct, wrong, blank, total, usedSec, items }] }
  * }
+ * Chỉ kết quả các lần thi thử được lưu lâu dài (tab Câu sai); luyện tập không lưu câu sai.
  */
 export const STORAGE_KEY = 'tthcm-ontap-v1'
-export const REMOVE_STREAK = 2 // đúng liên tiếp bao nhiêu lần thì được gỡ khỏi kho sai
-const HISTORY_LIMIT = 30
+const HISTORY_LIMIT = 50
 
 const defaults = () => ({
   version: 1,
   theme: 'system',
-  tab: 'quiz',
-  quiz: { chapter: 'all', shuffle: true, session: null },
-  numbers: { chapter: 'all', shuffle: true, session: null },
-  review: { session: null },
-  stats: {},
-  wrong: {},
+  tab: 'study',
+  study: { chapter: 'all', shuffle: true, includePast: false, drillOnly: false, session: null, running: false },
   exam: { active: null, history: [] },
 })
 
@@ -30,23 +26,40 @@ function isObj(v) {
   return v !== null && typeof v === 'object' && !Array.isArray(v)
 }
 
-/** Trộn dữ liệu đọc từ localStorage với giá trị mặc định; bỏ qua phần hỏng. */
+function validChapter(c) {
+  return c === 'all' || (Number.isInteger(c) && c >= 1 && c <= 6)
+}
+
+function validSession(s) {
+  return isObj(s) && Array.isArray(s.order) && Number.isInteger(s.idx) && isObj(s.results)
+}
+
+/** Trộn dữ liệu đọc từ localStorage với mặc định; chấp nhận cả dữ liệu phiên bản cũ (tab quiz/numbers). */
 function sanitize(raw) {
   const base = defaults()
   if (!isObj(raw)) return base
   const out = { ...base }
   if (['system', 'light', 'dark'].includes(raw.theme)) out.theme = raw.theme
-  if (['quiz', 'numbers', 'exam', 'wrong'].includes(raw.tab)) out.tab = raw.tab
-  for (const k of ['quiz', 'numbers']) {
-    if (isObj(raw[k])) out[k] = { ...base[k], ...raw[k] }
+  if (['study', 'exam', 'wrong'].includes(raw.tab)) out.tab = raw.tab
+  else if (['quiz', 'numbers'].includes(raw.tab)) out.tab = 'study'
+  const oldStudy = isObj(raw.study) ? raw.study : isObj(raw.quiz) ? raw.quiz : null
+  if (oldStudy) {
+    out.study = {
+      ...base.study,
+      chapter: validChapter(oldStudy.chapter) ? oldStudy.chapter : 'all',
+      shuffle: typeof oldStudy.shuffle === 'boolean' ? oldStudy.shuffle : true,
+      includePast: oldStudy.includePast === true,
+      drillOnly: oldStudy.drillOnly === true,
+      session: isObj(raw.study) && validSession(oldStudy.session) ? oldStudy.session : null,
+      running: isObj(raw.study) && validSession(oldStudy.session) && oldStudy.running === true,
+    }
   }
-  if (isObj(raw.review)) out.review = { ...base.review, ...raw.review }
-  if (isObj(raw.stats)) out.stats = raw.stats
-  if (isObj(raw.wrong)) out.wrong = raw.wrong
   if (isObj(raw.exam)) {
     out.exam = {
       active: isObj(raw.exam.active) ? raw.exam.active : null,
-      history: Array.isArray(raw.exam.history) ? raw.exam.history.slice(0, HISTORY_LIMIT) : [],
+      history: Array.isArray(raw.exam.history)
+        ? raw.exam.history.filter((h) => isObj(h) && typeof h.at === 'number').slice(0, HISTORY_LIMIT)
+        : [],
     }
   }
   return out
@@ -92,7 +105,7 @@ export function useAppState() {
   return useSyncExternalStore(subscribe, getState)
 }
 
-// ----------------------------------------------------------------------------- hành động
+// ----------------------------------------------------------------------------- chung
 
 export function setTheme(theme) {
   update((s) => ({ ...s, theme }))
@@ -102,44 +115,35 @@ export function setTab(tab) {
   update((s) => ({ ...s, tab }))
 }
 
-export function patchMode(mode, patch) {
-  update((s) => ({ ...s, [mode]: { ...s[mode], ...patch } }))
+// ----------------------------------------------------------------------------- ôn tập
+
+export function patchStudy(patch) {
+  update((s) => ({ ...s, study: { ...s.study, ...patch } }))
 }
 
-/** Ghi nhận một lần trả lời: cập nhật thống kê + kho câu sai. */
-function applyAnswer(s, key, source, isCorrect, now) {
-  const prev = s.stats[key] ?? { right: 0, wrong: 0 }
-  const stats = {
-    ...s.stats,
-    [key]: { right: prev.right + (isCorrect ? 1 : 0), wrong: prev.wrong + (isCorrect ? 0 : 1) },
-  }
-  const wrong = { ...s.wrong }
-  if (!isCorrect) {
-    const w = wrong[key]
-    wrong[key] = { source, count: (w?.count ?? 0) + 1, streak: 0, lastWrongAt: now }
-  } else if (wrong[key]) {
-    wrong[key] = { ...wrong[key], streak: wrong[key].streak + 1 }
-  }
-  return { ...s, stats, wrong }
+/** Bắt đầu một phiên ôn tập mới và mở màn hình làm bài. */
+export function startStudy(session) {
+  update((s) => ({ ...s, study: { ...s.study, session, running: true } }))
 }
 
-export function recordAnswer(key, source, isCorrect) {
-  update((s) => applyAnswer(s, key, source, isCorrect, Date.now()))
+/** Cập nhật tiến độ của phiên đang chạy (không đổi màn hình). */
+export function updateStudySession(session) {
+  update((s) => ({ ...s, study: { ...s.study, session } }))
 }
 
-/** Gỡ khỏi kho sai; chỉ được khi đã đúng đủ REMOVE_STREAK lần liên tiếp. */
-export function removeWrong(key) {
-  update((s) => {
-    const w = s.wrong[key]
-    if (!w || w.streak < REMOVE_STREAK) return s
-    const wrong = { ...s.wrong }
-    delete wrong[key]
-    return { ...s, wrong }
-  })
+/** Thoát về trang Ôn tập nhưng giữ phiên để tiếp tục sau. */
+export function pauseStudy() {
+  update((s) => ({ ...s, study: { ...s.study, running: false } }))
 }
 
-export function setSession(mode, session) {
-  update((s) => ({ ...s, [mode]: { ...s[mode], session } }))
+/** Tiếp tục phiên đã tạm dừng. */
+export function resumeStudy() {
+  update((s) => (s.study.session ? { ...s, study: { ...s.study, running: true } } : s))
+}
+
+/** Kết thúc hẳn phiên: bỏ tiến độ và về trang Ôn tập. */
+export function endStudy() {
+  update((s) => ({ ...s, study: { ...s.study, session: null, running: false } }))
 }
 
 // ----------------------------------------------------------------------------- thi thử
@@ -171,123 +175,103 @@ export function gradeExam(session) {
   return { correct, wrong, blank, total, score: total ? (correct / total) * 10 : 0 }
 }
 
-/** Nộp bài: khóa bài thi, lưu lịch sử, ghi nhận từng câu đã làm vào kho sai/thống kê. */
+/** Nộp bài: khóa bài thi và lưu một lần thi vào lịch sử (kèm các câu sai/bỏ trống để xem lại). */
 export function submitExam(now = Date.now()) {
   update((s) => {
     const active = s.exam.active
     if (!active || active.submittedAt) return s
     const g = gradeExam(active)
-    let next = s
+    const usedSec = Math.min(active.durationSec, Math.max(0, Math.round((now - active.startedAt) / 1000)))
+    const items = []
     active.items.forEach((it, i) => {
       const a = active.answers[i]
-      if (a === undefined || a === null) return // câu bỏ trống không vào kho sai
-      const source = it.key.startsWith('p-') ? 'past' : 'bank'
-      next = applyAnswer(next, it.key, source, a === it.correctIndex, now)
+      if (a === it.correctIndex) return
+      items.push({ n: i + 1, key: it.key, options: it.options, correctIndex: it.correctIndex, picked: a ?? null })
     })
-    const usedSec = Math.min(active.durationSec, Math.max(0, Math.round((now - active.startedAt) / 1000)))
     const entry = {
       at: now,
       kind: active.kind,
       score: g.score,
       correct: g.correct,
+      wrong: g.wrong,
+      blank: g.blank,
       total: g.total,
       usedSec,
+      items,
     }
     return {
-      ...next,
+      ...s,
       exam: {
         active: { ...active, submittedAt: now, usedSec },
-        history: [entry, ...next.exam.history].slice(0, HISTORY_LIMIT),
+        history: [entry, ...s.exam.history].slice(0, HISTORY_LIMIT),
       },
     }
   })
 }
 
-// ----------------------------------------------------------------------------- xuất / nhập tiến độ
+/** Xóa một lần thi khỏi lịch sử. */
+export function deleteAttempt(at) {
+  update((s) => ({ ...s, exam: { ...s.exam, history: s.exam.history.filter((h) => h.at !== at) } }))
+}
+
+/** Xóa toàn bộ lịch sử thi thử. */
+export function clearHistory() {
+  update((s) => ({ ...s, exam: { ...s.exam, history: [] } }))
+}
+
+// ----------------------------------------------------------------------------- xuất / nhập
 
 export function exportProgress() {
   const s = state
   return {
     app: 'tthcm-ontap',
-    version: 1,
+    version: 2,
     exportedAt: new Date().toISOString(),
     data: {
       theme: s.theme,
-      stats: s.stats,
-      wrong: s.wrong,
       history: s.exam.history,
       settings: {
-        quiz: { chapter: s.quiz.chapter, shuffle: s.quiz.shuffle },
-        numbers: { chapter: s.numbers.chapter, shuffle: s.numbers.shuffle },
+        study: { chapter: s.study.chapter, shuffle: s.study.shuffle, includePast: s.study.includePast, drillOnly: s.study.drillOnly },
       },
     },
   }
 }
 
-/** Kiểm tra cấu trúc file nhập; trả về chuỗi lỗi hoặc null nếu hợp lệ. */
+/** Kiểm tra cấu trúc file nhập; trả về chuỗi lỗi hoặc null nếu hợp lệ (nhận cả file phiên bản 1). */
 export function validateImport(obj) {
   if (!isObj(obj) || obj.app !== 'tthcm-ontap') return 'Không phải file tiến độ của ứng dụng này.'
-  if (obj.version !== 1) return 'Phiên bản file không được hỗ trợ.'
+  if (obj.version !== 1 && obj.version !== 2) return 'Phiên bản file không được hỗ trợ.'
   const d = obj.data
-  if (!isObj(d) || !isObj(d.stats) || !isObj(d.wrong) || !Array.isArray(d.history)) return 'File thiếu dữ liệu tiến độ.'
-  for (const [k, v] of Object.entries(d.wrong)) {
-    if (!isObj(v) || typeof v.count !== 'number' || typeof v.streak !== 'number') return `Mục kho sai "${k}" không hợp lệ.`
-  }
-  for (const [k, v] of Object.entries(d.stats)) {
-    if (!isObj(v) || typeof v.right !== 'number' || typeof v.wrong !== 'number') return `Thống kê "${k}" không hợp lệ.`
+  if (!isObj(d) || !Array.isArray(d.history)) return 'File thiếu lịch sử thi thử.'
+  for (const h of d.history) {
+    if (!isObj(h) || typeof h.at !== 'number' || typeof h.score !== 'number') return 'Có lần thi trong file không hợp lệ.'
   }
   return null
 }
 
-/** mode: 'merge' (giữ số lớn hơn) hoặc 'replace' (ghi đè toàn bộ tiến độ). */
-export function importProgress(obj, mode, isKnownKey = () => true) {
+/** mode: 'merge' (gộp các lần thi, bỏ trùng) hoặc 'replace' (thay toàn bộ lịch sử bằng file). */
+export function importProgress(obj, mode) {
   const d = obj.data
   update((s) => {
-    const base = mode === 'replace' ? { ...defaults(), tab: s.tab, exam: { active: s.exam.active, history: [] } } : s
-    const stats = { ...base.stats }
-    for (const [k, v] of Object.entries(d.stats)) {
-      if (!isKnownKey(k)) continue
-      const cur = stats[k]
-      stats[k] = cur && mode === 'merge' ? { right: Math.max(cur.right, v.right), wrong: Math.max(cur.wrong, v.wrong) } : v
-    }
-    const wrong = { ...base.wrong }
-    for (const [k, v] of Object.entries(d.wrong)) {
-      if (!isKnownKey(k)) continue // bỏ câu không còn trong ngân hàng
-      const cur = wrong[k]
-      wrong[k] =
-        cur && mode === 'merge'
-          ? {
-              source: v.source ?? cur.source,
-              count: Math.max(cur.count, v.count),
-              streak: cur.lastWrongAt >= (v.lastWrongAt ?? 0) ? cur.streak : v.streak,
-              lastWrongAt: Math.max(cur.lastWrongAt ?? 0, v.lastWrongAt ?? 0),
-            }
-          : v
-    }
     const seen = new Set()
-    const history = [...d.history, ...(mode === 'merge' ? base.exam.history : [])]
+    const history = [...d.history, ...(mode === 'merge' ? s.exam.history : [])]
       .filter((h) => isObj(h) && typeof h.at === 'number' && !seen.has(h.at) && seen.add(h.at))
       .sort((a, b) => b.at - a.at)
       .slice(0, HISTORY_LIMIT)
-    const settings = isObj(d.settings) ? d.settings : {}
+    const st = isObj(d.settings?.study) ? d.settings.study : {}
     return {
-      ...base,
-      theme: ['system', 'light', 'dark'].includes(d.theme) ? d.theme : base.theme,
-      quiz: { ...base.quiz, ...pickSettings(settings.quiz) },
-      numbers: { ...base.numbers, ...pickSettings(settings.numbers) },
-      stats,
-      wrong,
-      exam: { ...base.exam, history },
+      ...s,
+      theme: ['system', 'light', 'dark'].includes(d.theme) ? d.theme : s.theme,
+      study: {
+        ...s.study,
+        chapter: validChapter(st.chapter) ? st.chapter : s.study.chapter,
+        shuffle: typeof st.shuffle === 'boolean' ? st.shuffle : s.study.shuffle,
+        includePast: typeof st.includePast === 'boolean' ? st.includePast : s.study.includePast,
+        drillOnly: typeof st.drillOnly === 'boolean' ? st.drillOnly : s.study.drillOnly,
+      },
+      exam: { ...s.exam, history },
     }
   })
-}
-
-function pickSettings(v) {
-  if (!isObj(v)) return {}
-  const out = {}
-  if (v.chapter === 'all' || (Number.isInteger(v.chapter) && v.chapter >= 1 && v.chapter <= 6)) out.chapter = v.chapter
-  if (typeof v.shuffle === 'boolean') out.shuffle = v.shuffle
-  return out
 }
 
 export function resetAll() {

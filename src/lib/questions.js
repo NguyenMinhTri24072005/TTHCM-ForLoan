@@ -14,10 +14,9 @@ export const CHAPTER_TITLES = {
 
 export const TYPE_LABELS = {
   concept: 'Khái niệm',
-  timeline: 'Mốc năm',
+  timeline: 'Mốc thời gian',
   number: 'Con số',
   quote: 'Trích dẫn',
-  past: 'Đề tham khảo',
 }
 
 export const EXAM_SIZE = 40
@@ -27,6 +26,7 @@ export const EXAM_MINUTES = 50
 export const BANK = bankData.map((q) => ({
   key: q.id,
   source: 'bank',
+  examNo: null,
   chapter: q.chapter,
   type: q.type,
   question: q.question,
@@ -34,30 +34,25 @@ export const BANK = bankData.map((q) => ({
   distractors: q.distractors,
   explanation: q.explanation,
   tip: q.tip,
+  verification: null,
 }))
 
-/** Đề tham khảo (40 câu), giữ thứ tự A–D như đề giấy. */
+/** Đề tham khảo (40 câu), giữ thứ tự A–D như đề giấy; mỗi câu đã được xếp vào một chương. */
 export const PAST = pastData.questions.map((q) => {
   const letters = ['A', 'B', 'C', 'D']
-  const correct = q.options[q.answer]
-  const parts = []
-  parts.push(
-    q.answerSource === 'circled'
-      ? 'Đáp án được khoanh tay trên đề giấy.'
-      : 'Đáp án suy ra từ tài liệu ôn tập (đề giấy không khoanh sẵn).',
-  )
-  if (q.note) parts.push(q.note)
   return {
     key: `p-${String(q.id).padStart(2, '0')}`,
     source: 'past',
-    chapter: null,
-    type: 'past',
+    examNo: q.id,
+    chapter: q.chapter,
+    type: q.type,
     question: q.question,
-    correct,
+    correct: q.options[q.answer],
     distractors: letters.filter((l) => l !== q.answer).map((l) => q.options[l]),
     orderedOptions: letters.map((l) => q.options[l]),
-    explanation: parts.join(' '),
+    explanation: q.explanation,
     tip: null,
+    verification: q.verification?.status ?? null,
   }
 })
 
@@ -65,6 +60,14 @@ export const BY_KEY = new Map([...BANK, ...PAST].map((q) => [q.key, q]))
 
 export function getQuestion(key) {
   return BY_KEY.get(key) ?? null
+}
+
+/** Chú thích chương/nguồn của một câu, hiện trong phần giải thích. */
+export function chapterNote(q) {
+  const parts = []
+  if (q.source === 'past') parts.push(`Đề thi tham khảo, câu ${q.examNo}`)
+  if (q.chapter) parts.push(`Chương ${q.chapter}: ${CHAPTER_TITLES[q.chapter]}`)
+  return parts.join(' · ')
 }
 
 /** Fisher–Yates: trả về bản sao đã xáo trộn, không đổi mảng gốc. */
@@ -89,20 +92,27 @@ export function isDrill(q) {
   return q.type === 'number' || q.type === 'timeline'
 }
 
-export function chapterCounts(predicate = () => true) {
+/** Các câu thuộc phạm vi ôn tập đã chọn. */
+export function studyPool({ chapter = 'all', includePast = false, drillOnly = false }) {
+  const all = includePast ? [...BANK, ...PAST] : BANK
+  return all.filter((q) => (chapter === 'all' || q.chapter === chapter) && (!drillOnly || isDrill(q)))
+}
+
+/** Số câu theo từng chương (và 'all') với các tùy chọn hiện tại. */
+export function studyCounts({ includePast = false, drillOnly = false }) {
   const counts = { all: 0 }
   for (const c of CHAPTERS) counts[c] = 0
-  for (const q of BANK) {
-    if (!predicate(q)) continue
+  for (const q of studyPool({ includePast, drillOnly })) {
     counts.all += 1
     counts[q.chapter] += 1
   }
   return counts
 }
 
-/** Danh sách key theo bộ lọc chương/loại. */
-export function filterKeys(chapter, predicate = () => true) {
-  return BANK.filter((q) => predicate(q) && (chapter === 'all' || q.chapter === chapter)).map((q) => q.key)
+/** Tạo phiên ôn tập từ danh sách key (bỏ key không còn tồn tại). */
+export function makeSession(keys, shuffleOn) {
+  const order = keys.filter((k) => getQuestion(k))
+  return { order: shuffleOn ? shuffle(order) : order, idx: 0, results: {} }
 }
 
 /** Đề thi thử: 'past' = đề tham khảo, 'random' = 40 câu ngẫu nhiên từ ngân hàng. */
@@ -124,10 +134,4 @@ export function buildExamItems(kind) {
 
 export function formatScore(n) {
   return (Math.round(n * 100) / 100).toLocaleString('vi-VN', { maximumFractionDigits: 2 })
-}
-
-/** Tạo phiên luyện tập từ danh sách key (bỏ key không còn tồn tại). */
-export function makeSession(keys, shuffleOn) {
-  const order = keys.filter((k) => getQuestion(k))
-  return { order: shuffleOn ? shuffle(order) : order, idx: 0, results: {} }
 }
