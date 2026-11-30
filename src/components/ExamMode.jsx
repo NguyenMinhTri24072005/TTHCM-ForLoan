@@ -4,11 +4,12 @@ import {
   ArrowRight,
   Clock,
   Flag,
-  LayoutGrid,
   ListChecks,
+  RotateCcw,
   Send,
   Shuffle,
 } from 'lucide-react'
+import QuestionMatrix from './QuestionMatrix.jsx'
 import ReviewItem from './ReviewItem.jsx'
 import { Badge, Button, Card, Chip, Modal } from './ui.jsx'
 import { EXAM_MINUTES, EXAM_SIZE, buildExamItems, formatScore, getQuestion } from '../lib/questions.js'
@@ -117,7 +118,7 @@ function ExamStart({ history }) {
 
 // ----------------------------------------------------------------------------- đang làm bài
 function ExamRun({ session }) {
-  const [gridOpen, setGridOpen] = useState(false)
+  const [matrixOpen, setMatrixOpen] = useState(false)
   const [confirmOpen, setConfirmOpen] = useState(false)
   const now = useNow(true)
   const remaining = Math.max(0, Math.round((session.endsAt - now) / 1000))
@@ -185,14 +186,28 @@ function ExamRun({ session }) {
           Đã làm {answeredCount}/{items.length}
         </span>
         <div className="flex gap-2">
-          <Button variant="secondary" className="!min-h-10 !px-3" onClick={() => setGridOpen(true)} aria-label="Mở bảng lưới câu hỏi">
-            <LayoutGrid size={16} />
-          </Button>
           <Button className="!min-h-10 !px-3" onClick={() => setConfirmOpen(true)}>
             <Send size={15} /> Nộp bài
           </Button>
         </div>
       </div>
+
+      <QuestionMatrix
+        cells={items.map((_, i) => ({ status: answers[i] !== undefined ? 'answered' : 'blank', flagged: !!flags[i] }))}
+        current={current}
+        open={matrixOpen}
+        onToggle={() => setMatrixOpen((v) => !v)}
+        onJump={(i) => {
+          go(i)
+          setMatrixOpen(false)
+        }}
+        summary={`Đang ở câu ${current + 1} · đã làm ${answeredCount}/${items.length}`}
+        legend={[
+          { label: 'đã làm', className: 'bg-teal-600 dark:bg-teal-500' },
+          { label: 'chưa làm', className: 'bg-slate-300 dark:bg-slate-600' },
+          { label: 'đánh dấu', className: 'bg-amber-400' },
+        ]}
+      />
 
       <div className="space-y-3">
         <div className="flex items-center justify-between gap-2">
@@ -254,41 +269,6 @@ function ExamRun({ session }) {
         </div>
       </div>
 
-      {gridOpen && (
-        <Modal title="Bảng câu hỏi" onClose={() => setGridOpen(false)}>
-          <div className="grid grid-cols-8 gap-1.5" role="list">
-            {items.map((_, i) => {
-              const answered = answers[i] !== undefined
-              return (
-                <button
-                  key={i}
-                  type="button"
-                  role="listitem"
-                  aria-label={`Câu ${i + 1}${answered ? ', đã làm' : ', chưa làm'}${flags[i] ? ', đã đánh dấu' : ''}`}
-                  onClick={() => {
-                    go(i)
-                    setGridOpen(false)
-                  }}
-                  className={`relative h-9 rounded-lg text-sm font-semibold ${
-                    answered
-                      ? 'bg-teal-600 text-white dark:bg-teal-500 dark:text-slate-950'
-                      : 'bg-slate-200 text-slate-700 dark:bg-slate-700 dark:text-slate-300'
-                  } ${i === current ? 'ring-2 ring-indigo-500 ring-offset-2 ring-offset-white dark:ring-offset-slate-800' : ''}`}
-                >
-                  {i + 1}
-                  {flags[i] && <span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full bg-amber-400" />}
-                </button>
-              )
-            })}
-          </div>
-          <div className="mt-3 flex flex-wrap gap-3 text-xs text-slate-500 dark:text-slate-400">
-            <span>■ đã làm</span>
-            <span>□ chưa làm</span>
-            <span>● đánh dấu</span>
-          </div>
-        </Modal>
-      )}
-
       {confirmOpen && (
         <Modal
           title="Nộp bài?"
@@ -337,6 +317,21 @@ function ExamResult({ session }) {
 
   return (
     <div className="space-y-4">
+      <div className="sticky top-0 z-20 -mx-4 flex items-center justify-between gap-3 border-b border-slate-200 bg-slate-50/95 px-4 py-2.5 backdrop-blur dark:border-slate-700/70 dark:bg-slate-900/95">
+        <div className="min-w-0 leading-tight">
+          <div className={`text-lg font-extrabold ${passed ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}`}>
+            {formatScore(g.score)}
+            <span className="text-sm font-bold text-slate-400">/10</span>
+          </div>
+          <div className="truncate text-xs text-slate-500 dark:text-slate-400">
+            Đúng {g.correct} · Sai {g.wrong} · Bỏ trống {g.blank}
+          </div>
+        </div>
+        <Button className="!min-h-10 shrink-0 !px-4" onClick={clearExam}>
+          <RotateCcw size={15} /> Làm đề khác
+        </Button>
+      </div>
+
       <Card className="space-y-2 text-center">
         <div className="text-sm font-semibold text-slate-500 dark:text-slate-400">
           {session.kind === 'past' ? 'Đề tham khảo' : 'Đề ngẫu nhiên'} · thời gian {fmtClock(session.usedSec ?? 0)}
@@ -375,10 +370,6 @@ function ExamResult({ session }) {
           <ReviewItem key={i} n={i + 1} it={it} picked={a} />
         ))}
       </div>
-
-      <Button className="w-full" onClick={clearExam}>
-        Làm đề khác
-      </Button>
     </div>
   )
 }

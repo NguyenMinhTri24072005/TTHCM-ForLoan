@@ -1,5 +1,55 @@
-import { useEffect } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { X } from 'lucide-react'
+
+/**
+ * Hàng cuộn ngang có thanh trượt bên dưới để kéo (hiện khi nội dung dài hơn khung).
+ * Thanh trượt đồng bộ hai chiều với việc vuốt/cuộn hàng.
+ */
+export function ScrollRow({ children, label = 'Kéo để xem thêm' }) {
+  const rowRef = useRef(null)
+  const [scrollable, setScrollable] = useState(false)
+  const [pos, setPos] = useState(0)
+
+  useEffect(() => {
+    const el = rowRef.current
+    if (!el) return undefined
+    const ro = new ResizeObserver(() => setScrollable(el.scrollWidth > el.clientWidth + 1))
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [])
+
+  const onScroll = (e) => {
+    const el = e.currentTarget
+    const max = el.scrollWidth - el.clientWidth
+    setPos(max > 0 ? Math.round((el.scrollLeft / max) * 1000) : 0)
+  }
+
+  const onSlide = (e) => {
+    const el = rowRef.current
+    const v = Number(e.target.value)
+    setPos(v)
+    if (el) el.scrollLeft = (v / 1000) * (el.scrollWidth - el.clientWidth)
+  }
+
+  return (
+    <div>
+      <div ref={rowRef} onScroll={onScroll} className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1">
+        {children}
+      </div>
+      {scrollable && (
+        <input
+          type="range"
+          min={0}
+          max={1000}
+          value={pos}
+          onChange={onSlide}
+          aria-label={label}
+          className="mt-2 block h-2 w-full cursor-pointer accent-teal-600 dark:accent-teal-400"
+        />
+      )}
+    </div>
+  )
+}
 
 export function Chip({ active, onClick, children, className = '' }) {
   return (

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { ArrowRight } from 'lucide-react'
+import { ArrowLeft, ArrowRight } from 'lucide-react'
 import ExplanationPanel from './ExplanationPanel.jsx'
 import { Badge, Button } from './ui.jsx'
 import { CHAPTER_TITLES, TYPE_LABELS, shuffledOptions } from '../lib/questions.js'
@@ -13,9 +13,13 @@ const LETTERS = ['A', 'B', 'C', 'D']
  * - Phím 1–4 chọn đáp án; Enter/Space sang câu tiếp.
  * `previous`: nếu câu này đã được ghi nhận trước khi tải lại trang, hiện luôn đáp án đúng (không ghi nhận lần nữa).
  */
-export default function QuestionCard({ q, previous, onAnswer, onNext, nextLabel = 'Câu tiếp', footerHint }) {
+export default function QuestionCard({ q, previous, previousPick, onAnswer, onNext, onPrev, nextLabel = 'Câu tiếp', footerHint }) {
   const [opts] = useState(() => shuffledOptions(q))
-  const [picked, setPicked] = useState(previous === undefined ? null : -1)
+  const [picked, setPicked] = useState(() => {
+    if (previous === undefined) return null
+    const i = opts.findIndex((o) => o.text === previousPick)
+    return i >= 0 ? i : -1 // -1: đã trả lời nhưng không nhớ lựa chọn
+  })
   const nextRef = useRef(null)
   const revealRef = useRef(null)
   const answered = picked !== null
@@ -24,7 +28,7 @@ export default function QuestionCard({ q, previous, onAnswer, onNext, nextLabel 
     (i) => {
       if (picked !== null) return
       setPicked(i)
-      onAnswer(opts[i].correct)
+      onAnswer(opts[i].correct, opts[i].text)
     },
     [picked, opts, onAnswer],
   )
@@ -37,6 +41,9 @@ export default function QuestionCard({ q, previous, onAnswer, onNext, nextLabel 
       if (!answered && ['1', '2', '3', '4'].includes(e.key)) {
         e.preventDefault()
         choose(Number(e.key) - 1)
+      } else if (e.key === 'ArrowLeft' && onPrev) {
+        e.preventDefault()
+        onPrev()
       } else if (answered && (e.key === 'Enter' || e.key === ' ')) {
         if (t instanceof Element && t.closest('button, a')) return // để nút đang focus tự xử lý
         e.preventDefault()
@@ -45,7 +52,7 @@ export default function QuestionCard({ q, previous, onAnswer, onNext, nextLabel 
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [answered, choose, onNext])
+  }, [answered, choose, onNext, onPrev])
 
   useEffect(() => {
     if (!answered) return
@@ -119,11 +126,16 @@ export default function QuestionCard({ q, previous, onAnswer, onNext, nextLabel 
         </div>
       )}
 
-      <div className="flex items-center justify-between gap-3 pt-1">
-        <span className="hidden text-xs text-slate-500 sm:block dark:text-slate-400">
-          {answered ? 'Enter / Space: câu tiếp' : footerHint ?? 'Phím 1–4: chọn đáp án'}
+      <div className="flex items-center justify-between gap-2 pt-1">
+        {onPrev && (
+          <Button variant="secondary" onClick={onPrev} aria-label="Câu trước">
+            <ArrowLeft size={16} /> Trước
+          </Button>
+        )}
+        <span className="hidden flex-1 px-2 text-xs text-slate-500 sm:block dark:text-slate-400">
+          {answered ? 'Enter / Space: câu tiếp' : footerHint ?? 'Phím 1–4: chọn đáp án · ← câu trước'}
         </span>
-        <Button ref={nextRef} onClick={onNext} disabled={!answered} className="ml-auto w-full sm:w-auto">
+        <Button ref={nextRef} onClick={onNext} disabled={!answered} className="ml-auto flex-1 sm:flex-none">
           {nextLabel} <ArrowRight size={16} />
         </Button>
       </div>

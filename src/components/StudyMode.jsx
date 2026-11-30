@@ -1,7 +1,7 @@
 import { useMemo } from 'react'
 import { FileText, Hash, Play, RotateCcw, Shuffle } from 'lucide-react'
 import QuizRunner from './QuizRunner.jsx'
-import { Button, Card, Chip } from './ui.jsx'
+import { Button, Card, Chip, ScrollRow } from './ui.jsx'
 import { CHAPTERS, CHAPTER_TITLES, EXAM_SIZE, makeSession, studyCounts, studyPool } from '../lib/questions.js'
 import { endStudy, patchStudy, pauseStudy, resumeStudy, startStudy, updateStudySession, useAppState } from '../lib/store.js'
 
@@ -62,7 +62,7 @@ export default function StudyMode() {
       <Card className="space-y-4">
         <div>
           <div className="mb-2 text-sm font-semibold text-slate-800 dark:text-slate-200">1. Chọn phạm vi</div>
-          <div className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-1">
+          <ScrollRow label="Kéo thanh trượt để xem các chương">
             <Chip active={chapter === 'all'} onClick={() => patchStudy({ chapter: 'all' })}>
               Tất cả · {counts.all}
             </Chip>
@@ -76,7 +76,7 @@ export default function StudyMode() {
                 Chương {c} · {counts[c]}
               </Chip>
             ))}
-          </div>
+          </ScrollRow>
           <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
             {chapter === 'all' ? 'Ôn lần lượt toàn bộ các chương.' : `Chương ${chapter}: ${CHAPTER_TITLES[chapter]}`}
           </p>

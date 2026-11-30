@@ -1,6 +1,7 @@
-import { useCallback } from 'react'
+import { useCallback, useState } from 'react'
 import { ArrowLeft, CheckCircle2, Home, RotateCcw, Trophy, XCircle } from 'lucide-react'
 import QuestionCard from './QuestionCard.jsx'
+import QuestionMatrix from './QuestionMatrix.jsx'
 import { Button, Card, ProgressBar } from './ui.jsx'
 import { getQuestion, makeSession } from '../lib/questions.js'
 
@@ -14,11 +15,19 @@ export default function QuizRunner({ session, onChange, onExit, onFinish }) {
   const key = order[idx]
   const q = key ? getQuestion(key) : null
 
+  const [matrixOpen, setMatrixOpen] = useState(false)
+
   const handleAnswer = useCallback(
-    (isCorrect) => onChange({ ...session, results: { ...session.results, [key]: isCorrect } }),
+    (isCorrect, pick) =>
+      onChange({
+        ...session,
+        results: { ...session.results, [key]: isCorrect },
+        picks: { ...(session.picks ?? {}), [key]: pick },
+      }),
     [key, session, onChange],
   )
   const handleNext = useCallback(() => onChange({ ...session, idx: session.idx + 1 }), [session, onChange])
+  const handlePrev = useCallback(() => onChange({ ...session, idx: Math.max(0, session.idx - 1) }), [session, onChange])
 
   const rightCount = Object.values(results).filter(Boolean).length
   const wrongKeys = Object.entries(results)
@@ -77,12 +86,30 @@ export default function QuizRunner({ session, onChange, onExit, onFinish }) {
         </div>
         <ProgressBar value={idx} max={order.length} />
       </div>
+      <QuestionMatrix
+        cells={order.map((k) => ({ status: results[k] === undefined ? 'blank' : results[k] ? 'correct' : 'wrong' }))}
+        current={idx}
+        open={matrixOpen}
+        onToggle={() => setMatrixOpen((v) => !v)}
+        onJump={(i) => {
+          onChange({ ...session, idx: i })
+          setMatrixOpen(false)
+        }}
+        summary={`Đã làm ${Object.keys(results).length}/${order.length}`}
+        legend={[
+          { label: 'đúng', className: 'bg-emerald-500' },
+          { label: 'sai', className: 'bg-rose-500' },
+          { label: 'chưa làm', className: 'bg-slate-300 dark:bg-slate-600' },
+        ]}
+      />
       <QuestionCard
         key={`${key}-${idx}`}
         q={q}
         previous={results[key]}
+        previousPick={session.picks?.[key]}
         onAnswer={handleAnswer}
         onNext={handleNext}
+        onPrev={idx > 0 ? handlePrev : undefined}
         nextLabel={idx + 1 >= order.length ? 'Xem kết quả' : 'Câu tiếp'}
       />
     </div>
